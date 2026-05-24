@@ -1,0 +1,3732 @@
+#---------------------------------------------------#
+## last update：2026-05-23 13:50:42.549770
+#---------------------------------------------------#
+port: 7890
+socks-port: 7891
+redir-port: 7892
+allow-lan: false
+mode: rule
+log-level: silent
+external-controller: '0.0.0.0:9090'
+secret: ''
+dns:
+  enable: true
+  ipv6: false
+  listen: '0.0.0.0:53'
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+    - 'tcp://223.5.5.5'
+    - 223.6.6.6
+    - 119.29.29.29
+    - 8.8.8.8
+    - 114.114.114.114
+  fallback:
+    - 'tls://223.5.5.5:853'
+    - 'https://223.5.5.5/dns-query'
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+    domain:
+      - '+.google.com'
+      - '+.facebook.com'
+      - '+.youtube.com'
+
+proxies:
+  - cipher: chacha20-ietf-poly1305
+    name: AE-147.78.0.182-0118 | 29.905MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 147.78.0.182
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: AR-190.103.176.32-0100 | 56.851MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 190.103.176.32
+    type: ss
+  - cipher: aes-256-cfb
+    name: AT-37.235.56.69-0168 | 0.626MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 37.235.56.69
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: AT-37.235.56.69-0169 | 0.486MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 37.235.56.69
+    type: ss
+  - cipher: aes-256-gcm
+    name: AZ-62.212.239.53-0223 | 0.0MB
+    password: n8w4StnbVD9dmXYn4Ajt87EA
+    port: 31572
+    server: 62.212.239.53
+    type: ss
+  - cipher: aes-256-cfb
+    name: BE-192.71.249.78-0154 | 0.18MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 192.71.249.78
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: BG-89.44.197.181-5084 | 24.596MB
+    password: zDLmeWRsfcFdKT1Tpy02xodEToqCldTxvZcRoPIZZtBdnIEL
+    port: 31348
+    server: 89.44.197.181
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: BO-185.93.173.60-0165 | 0.173MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 185.93.173.60
+    type: ss
+  - cipher: aes-256-cfb
+    name: BR-38.54.57.90-0166 | 0.097MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 38.54.57.90
+    type: ss
+  - cipher: aes-256-cfb
+    name: CO-154.223.16.212-0153 | 0.252MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 154.223.16.212
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: CY-45.15.185.70-0187 | 0.329MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 45.15.185.70
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: EC-185.47.253.227-0181 | 0.349MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 185.47.253.227
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: EC-38.165.231.25-0123 | 81.772MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 38.165.231.25
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: FI-193.47.60.186-0114 | 28.05MB
+    password: yKVMoB3AwiTEznpnoq2FYR
+    port: 28687
+    server: 193.47.60.186
+    type: ss
+  - cipher: aes-256-cfb
+    name: HR-46.183.184.60-0161 | 1.3MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 46.183.184.60
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: IE-46.137.15.86-0224 | 0.0MB
+    network: ws
+    port: 443
+    server: mail2my.herokuapp.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 386affd2-1fbc-4995-acc9-2de6c1abfee4
+    ws-opts:
+      headers:
+        Host: mail2my.herokuapp.com
+      path: /
+  - cipher: chacha20-ietf-poly1305
+    name: IT-176.126.83.158-0173 | 0.2MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 176.126.83.158
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: LT-193.135.174.135-0147 | 0.728MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 193.135.174.135
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: LV-46.183.217.204-0113 | 34.26MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 46.183.217.204
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: MA-154.70.207.97-0160 | 0.225MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 154.70.207.97
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: MA-188.214.157.30-0188 | 0.017MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 188.214.157.30
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: MA-188.214.157.58-0178 | 0.047MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 188.214.157.58
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: MD-94.131.108.36-0119 | 0.0MB
+    network: ws
+    port: 443
+    server: 94.131.108.36
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 9855f1f0-a800-40d4-8b38-c7d3eb79302d
+    ws-opts:
+      path: /
+  - cipher: aes-256-cfb
+    name: MK-46.183.185.37-0171 | 1.92MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 46.183.185.37
+    type: ss
+  - cipher: aes-256-cfb
+    name: MT-171.22.254.17-0099 | 50.733MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 171.22.254.17
+    type: ss
+  - cipher: aes-256-gcm
+    name: MU-154.127.50.138-0204 | 0.0MB
+    password: n8w4StnbVD9dmXYn4Ajt87EA
+    port: 31572
+    server: 154.127.50.138
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: PA-138.186.142.80-0101 | 42.767MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 138.186.142.80
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: PA-138.186.142.81-0098 | 45.24MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 138.186.142.81
+    type: ss
+  - cipher: aes-256-cfb
+    name: PE-138.186.143.32-0167 | 0.966MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 138.186.143.32
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: PE-138.186.143.32-0170 | 0.335MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 138.186.143.32
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: PK-156.59.243.6-0163 | 0.237MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 156.59.243.6
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: PT-185.113.143.186-0128 | 14.494MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 185.113.143.186
+    type: ss
+  - cipher: aes-256-cfb
+    name: PY-38.165.233.93-0134 | 2.997MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 38.165.233.93
+    type: ss
+  - alterId: 4
+    cipher: auto
+    name: RELAY-104.19.192.19-0225 | 0.0MB
+    network: ws
+    port: 443
+    server: 104.19.192.19
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 62af99c3-0874-40a8-bb0c-15708625d2bf
+    ws-opts:
+      headers:
+        Host: cf.souji.ga
+      path: /
+  - alterId: 4
+    cipher: auto
+    name: RELAY-104.19.45.116-0199 | 0.0MB
+    network: ws
+    port: 443
+    server: 104.19.45.116
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: dbb1253f-c663-42b0-a3bf-ceae0e8d0e46
+    ws-opts:
+      headers:
+        Host: 35044ac9a120f4dd5.spbohk.com
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: RELAY-104.21.49.65-0194 | 0.0MB
+    network: ws
+    port: 2083
+    server: techplanet.today
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 8a21b84d-183e-450d-ec82-8d45855d8180
+    ws-opts:
+      headers:
+        Host: xui.mycf.ml
+      path: /
+  - cipher: chacha20-ietf-poly1305
+    name: SC-154.205.146.153-0234 | 0.02MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 154.205.146.153
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: SC-154.205.150.157-0150 | 0.936MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 154.205.150.157
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: SC-154.205.153.107-0158 | 0.493MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 154.205.153.107
+    type: ss
+  - cipher: aes-256-cfb
+    name: SC-154.223.20.79-0184 | 0.327MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 154.223.20.79
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: SC-154.223.20.79-0185 | 0.211MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 154.223.20.79
+    type: ss
+  - cipher: aes-256-cfb
+    name: SC-154.90.62.168-0164 | 1.004MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 154.90.62.168
+    type: ss
+  - cipher: aes-256-cfb
+    name: SC-154.90.63.177-0145 | 2.134MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 154.90.63.177
+    type: ss
+  - cipher: aes-256-cfb
+    name: SI-192.71.244.150-0176 | 0.383MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 192.71.244.150
+    type: ss
+  - cipher: aes-256-cfb
+    name: VN-103.163.218.2-0155 | 2.353MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 103.163.218.2
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: ZA-102.133.165.160-0125 | 10.862MB
+    password: Xsy8Ox4yOV3xLlpxtjzs3X
+    port: 16233
+    server: 102.133.165.160
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: ZA-102.37.156.224-0124 | 11.937MB
+    password: aduB9HGxQHjA2SBMRjkHX6
+    port: 443
+    server: 102.37.156.224
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: ZA-156.38.168.58-0108 | 38.403MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 156.38.168.58
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: 🇨🇦CA-134.195.198.147-6975 | 30.201MB
+    network: ws
+    port: 443
+    server: 134.195.198.147
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    ws-opts:
+      headers:
+        Host: inna.cfd
+      path: /
+  - cipher: rc4-md5
+    name: 🇨🇦CA-137.184.174.93-0063 | 89.174MB
+    password: 14fFPrbezE3HDZzsMOr6
+    port: 8080
+    server: 137.184.174.93
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇦CA-196.247.59.154-0193 | 0.0MB
+    password: G!yBwPWH3Vao
+    port: 806
+    server: 196.247.59.154
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: 🇨🇦CA-23.162.200.227-0141 | 0.0MB
+    network: ws
+    port: 443
+    server: 23.162.200.227
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    ws-opts:
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇨🇦CA-23.162.200.227-6973 | 9.068MB
+    network: ws
+    port: 443
+    server: 23.162.200.227
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+    ws-opts:
+      path: /
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇦CA-23.95.76.59-0121 | 18.239MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 23.95.76.59
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇦CA-45.154.204.7-0122 | 16.277MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 45.154.204.7
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇦CA-79.127.200.169-0061 | 126.987MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 79.127.200.169
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇨🇦CA-79.127.233.170-0062 | 115.633MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 79.127.233.170
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇨🇦CA-85.208.108.20-0241 | 0.0MB
+    password: RexnBgU7EV5ADxG
+    port: 7001
+    server: 85.208.108.20
+    type: ss
+  - alterId: 1
+    cipher: auto
+    name: 🇨🇳CN-111.6.78.248-0200 | 0.0MB
+    network: ws
+    port: 11402
+    server: 111.6.78.248
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 119f999c-2cf9-36cd-bf7b-08fdf66dbd45
+    ws-opts:
+      headers:
+        Host: xuexi.cn
+      path: /
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-111.248.69.4-0130 | 4.121MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: r3mrcg007134n4g.cybervena.com
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-111.248.87.48-0139 | 0.0MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: r3mrcg007117fb8.cybervena.com
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-111.248.95.242-0245 | 3.023MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: r3mrcg007147vhp.cybervena.com
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-114.45.177.19-0138 | 0.0MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: r3mrcg0011499tl.cybervena.com
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇨🇳TW-185.189.160.105-0148 | 2.663MB
+    password: qwerREWQ@@
+    port: 41632
+    server: 185.189.160.105
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇨🇳TW-223.165.4.173-0238 | 0.016MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 223.165.4.173
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-36.224.130.127-0133 | 0.0MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: r3mrcg00129437x.cybervena.com
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-36.224.139.206-0152 | 0.012MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: r3mrcg001287h3p.cybervena.com
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-36.228.133.47-0135 | 4.486MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: nbmrcg0034686rw.cybervena.com
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-36.230.2.123-0244 | 0.0MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: r3mrcg001269pz2.cybervena.com
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇨🇳TW-61.231.49.246-0196 | 0.0MB
+    password: 7e731ec3-f8e1-43f6-92cf-3978d14705c4
+    port: 50099
+    server: r3mrcg001286ek2.cybervena.com
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇩🇪DE-38.60.250.107-0174 | 0.034MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 38.60.250.107
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇩🇪DE-8.209.74.72-0115 | 31.056MB
+    password: PWpjPo3tqhPN4yRZ
+    port: 20001
+    server: 8.209.74.72
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇩🇰DK-192.36.27.94-0137 | 1.933MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 192.36.27.94
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇪🇸ES-37.143.130.203-0191 | 0.0MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 37.143.130.203
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇪🇸ES-45.154.206.192-0136 | 0.508MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 45.154.206.192
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-138.68.153.223-0103 | 41.764MB
+    password: idMvoewrSyLLvEvP03k9zR
+    port: 46576
+    server: 138.68.153.223
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇬🇧GB-141.98.101.178-0116 | 27.104MB
+    password: shadowsocks
+    port: 443
+    server: 141.98.101.178
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇬🇧GB-141.98.101.182-0117 | 20.155MB
+    password: shadowsocks
+    port: 443
+    server: 141.98.101.182
+    type: ss
+  - cipher: rc4-md5
+    name: 🇬🇧GB-146.70.61.37-0092 | 32.934MB
+    password: 14fFPrbezE3HDZzsMOr6
+    port: 8080
+    server: 146.70.61.37
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-51.11.9.239-0104 | 37.801MB
+    password: W74XFALLLuw6m5IA
+    port: 443
+    server: series-a2.samanehha.co
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-51.11.9.239-0106 | 37.483MB
+    password: W74XFALLLuw6m5IA
+    port: 443
+    server: admin.c1.webramz.co
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-51.11.9.239-0107 | 37.218MB
+    password: 1kVr0KATIJI7mwOF
+    port: 443
+    server: admin.c1.havij.co
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-51.11.9.239-0110 | 37.158MB
+    password: W74XFALLLuw6m5IA
+    port: 443
+    server: series-a1.samanehha.co
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.122-0248 | 0.0MB
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.122
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.124-0249 | 0.0MB
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.124
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.149-0083 | 84.797MB
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.149
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.155-0079 | 80.915MB
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.155
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.176-0070 | 84.704MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.176
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.179-0175 | 68.98MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.179
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.184-0177 | 0.223MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.184
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.186-0067 | 70.342MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.186
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.187-0064 | 89.762MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.187
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.189-0085 | 90.007MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.189
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.190-0068 | 85.015MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.190
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.191-0071 | 88.459MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.191
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.194-0072 | 91.284MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.194
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.199-0172 | 0.29MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.199
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.202-0076 | 91.069MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.202
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.205-0080 | 92.34MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.205
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.208-0075 | 89.972MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.208
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.210-0077 | 90.358MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.210
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.214-0065 | 89.106MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.214
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.217-0082 | 89.832MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.217
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.218-0069 | 83.603MB
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.218
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.35-0074 | 87.821MB
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.35
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇬🇧GB-82.38.31.61-0250 | 0.0MB
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.61
+    type: ss
+  - cipher: chacha20-ietf
+    name: 🇭🇰HK-103.149.182.105-0203 | 0.0MB
+    password: asd123456
+    port: 8388
+    server: 103.149.182.105
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇭🇰HK-112.213.102.188-0143 | 0.772MB
+    password: qwerREWQ@@
+    port: 41632
+    server: 112.213.102.188
+    type: ss
+  - alterId: 1
+    cipher: auto
+    name: 🇭🇰HK-18.167.90.167-0205 | 0.0MB
+    network: ws
+    port: 10004
+    server: 18.167.90.167
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 119f999c-2cf9-36cd-bf7b-08fdf66dbd45
+    ws-opts:
+      headers:
+        Host: xuexi.cn
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇭🇰HK-18.167.90.167-0206 | 0.0MB
+    network: ws
+    port: 10003
+    server: 18.167.90.167
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 119f999c-2cf9-36cd-bf7b-08fdf66dbd45
+    ws-opts:
+      headers:
+        Host: apple.com
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇭🇰HK-18.167.90.167-0207 | 0.0MB
+    network: ws
+    port: 10002
+    server: 18.167.90.167
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 119f999c-2cf9-36cd-bf7b-08fdf66dbd45
+    ws-opts:
+      headers:
+        Host: xuexi.cn
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇭🇰HK-18.167.90.167-0208 | 0.0MB
+    network: ws
+    port: 10001
+    server: 18.167.90.167
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 119f999c-2cf9-36cd-bf7b-08fdf66dbd45
+    ws-opts:
+      headers:
+        Host: xuexi.cn
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇭🇰HK-18.167.90.167-0209 | 0.0MB
+    network: ws
+    port: 10006
+    server: 18.167.90.167
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 119f999c-2cf9-36cd-bf7b-08fdf66dbd45
+    ws-opts:
+      headers:
+        Host: xuexi.cn
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇭🇰HK-18.167.90.167-0210 | 0.0MB
+    network: ws
+    port: 10005
+    server: 18.167.90.167
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 119f999c-2cf9-36cd-bf7b-08fdf66dbd45
+    ws-opts:
+      headers:
+        Host: xuexi.cn
+      path: /
+  - cipher: aes-256-cfb
+    name: 🇭🇰HK-203.23.128.33-0112 | 32.953MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 203.23.128.33
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: 🇭🇰HK-47.243.135.74-5149 | 0.189MB
+    network: ws
+    port: 55185
+    server: 47.243.135.74
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1375985e-334a-4c25-8f64-52a182bc8037
+    ws-opts:
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇭🇰HK-47.244.120.197-0192 | 0.0MB
+    network: ws
+    port: 44867
+    server: 47.244.120.197
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+    ws-opts:
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇭🇰HK-47.244.120.197-0237 | 0.0MB
+    network: ws
+    port: 36703
+    server: 47.244.120.197
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+    ws-opts:
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇭🇰HK-47.244.120.197-5148 | 0.017MB
+    network: ws
+    port: 36703
+    server: 47.244.120.197
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+    ws-opts:
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇭🇰HK-47.244.120.197-5150 | 0.013MB
+    network: ws
+    port: 44867
+    server: 47.244.120.197
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+    ws-opts:
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇭🇰HK-47.76.254.70-0251 | 0.13MB
+    network: ws
+    port: 443
+    server: n1753101277.4u9ma.icu
+    servername: 🇭🇰HK-47.76.254.70-0251 | 0.13MB
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 6ea48dfe-7de2-45dc-9267-d4d9effad9fc
+    ws-opts:
+      headers:
+        Host: n1753101277.4u9ma.icu
+      path: /
+  - cipher: aes-256-cfb
+    name: 🇮🇳IN-134.209.147.198-0182 | 0.173MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 134.209.147.198
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇮🇳IN-209.182.232.30-0126 | 9.81MB
+    password: UlGOeb1ImdVe3rc45c3J5wxd4cubJi0aVVRtGi
+    port: 41348
+    server: 209.182.232.30
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇯🇵JP-149.22.87.204-0120 | 20.358MB
+    password: shadowsocks
+    port: 443
+    server: 149.22.87.204
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵JP-168.138.43.75-0151 | 0.006MB
+    network: ws
+    port: 80
+    server: jp01.a0a.xyz
+    servername: 🇯🇵JP-168.138.43.75-0151 | 0.006MB
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+    ws-opts:
+      headers:
+        Host: jp01.a0a.xyz
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇯🇵JP-168.138.43.75-5157 | 3.546MB
+    network: ws
+    port: 80
+    server: jp01.a0a.xyz
+    servername: 🇯🇵JP-168.138.43.75-5157 | 3.546MB
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+    ws-opts:
+      headers:
+        Host: jp01.a0a.xyz
+      path: /
+  - cipher: aes-256-gcm
+    name: 🇰🇷KR-141.164.45.187-0132 | 0.148MB
+    password: TEzjfAYq2IjtuoS
+    port: 6679
+    server: 141.164.45.187
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇰🇷KR-141.164.45.187-0202 | 0.048MB
+    password: RexnBgU7EV5ADxG
+    port: 7001
+    server: 141.164.45.187
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: 🇰🇷KR-152.67.208.31-0129 | 7.315MB
+    network: ws
+    port: 443
+    server: chuncheon03.zgjok.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 81d5cac4-d039-4874-9a20-c391f580012d
+    ws-opts:
+      headers:
+        Host: chuncheon03.zgjok.com
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇰🇷KR-152.67.218.38-0131 | 3.039MB
+    network: ws
+    port: 443
+    server: 152.67.218.38
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: b5e9480a-b7aa-40a4-f9a7-5299b5e363b4
+    ws-opts:
+      headers:
+        Host: 152.67.218.38
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇰🇷KR-152.67.218.38-0162 | 4.944MB
+    network: ws
+    port: 443
+    server: 152.67.218.38
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: b5e9480a-b7aa-40a4-f9a7-5299b5e363b4
+    ws-opts:
+      path: /
+  - cipher: aes-256-gcm
+    name: 🇰🇷KR-203.32.26.24-0402 | 0.031MB
+    password: 63d7c17506d1f48b
+    port: 20129
+    server: 203.32.26.24
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇰🇷KR-211.178.105.134-0157 | 0.022MB
+    password: qwerREWQ@@
+    port: 6123
+    server: 211.178.105.134
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇰🇷KR-218.237.185.230-0146 | 0.093MB
+    password: qwerREWQ@@
+    port: 4652
+    server: 218.237.185.230
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇰🇷KR-218.237.185.230-0180 | 1.255MB
+    password: qwerREWQ@@
+    port: 4652
+    server: p141.panda001.net
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇰🇷KR-221.139.79.57-0189 | 0.094MB
+    password: qwerREWQ@@
+    port: 13979
+    server: 221.139.79.57
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: 🇲🇾MY-47.250.45.234-0190 | 0.0MB
+    network: ws
+    port: 43063
+    server: 47.250.45.234
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: c77f48f5-4be3-4461-b52b-49998e7b897b
+    ws-opts:
+      path: /
+  - cipher: aes-128-cfb
+    name: 🇳🇱NL-109.201.152.181-0081 | 64.52MB
+    password: shadowsocks
+    port: 443
+    server: 109.201.152.181
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-159.223.236.36-0111 | 37.087MB
+    password: WC0GbiCk67K8nHDaDHmYIX
+    port: 19582
+    server: 159.223.236.36
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-193.29.139.157-0066 | 88.425MB
+    password: 4a2rfixophdjffa8KVA4Aa
+    port: 8080
+    server: 193.29.139.157
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-193.29.139.179-0087 | 0.18MB
+    password: cvII85TrW6n0OGyfpHVS1u
+    port: 8080
+    server: 193.29.139.179
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-193.29.139.189-0084 | 92.933MB
+    password: cvII85TrW6n0OGyfpHVS1u
+    port: 8080
+    server: 193.29.139.189
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-193.29.139.202-0247 | 0.0MB
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 193.29.139.202
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-193.29.139.206-0093 | 90.854MB
+    password: 4a2rfixophdjffa8KVA4Aa
+    port: 8080
+    server: 193.29.139.206
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-193.29.139.217-0089 | 86.058MB
+    password: QCXDxuDlTTMD7jtgHUjIoj
+    port: 8080
+    server: 193.29.139.217
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-213.109.147.242-0144 | 0.245MB
+    password: VpKABcOpNNA0l5G2AVOmw8
+    port: 62685
+    server: 213.109.147.242
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇳🇱NL-51.15.23.166-0088 | 55.157MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 51.15.23.166
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇳🇱NL-51.15.23.63-0142 | 1.997MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 51.15.23.63
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇳🇱NL-79.127.227.53-0105 | 1.477MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 79.127.227.53
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-92.112.126.90-0236 | 0.0MB
+    password: RFK38Cg7APneSB5cWDcpbm
+    port: 443
+    server: switcher-nick-croquet.freesocks.work
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇳🇱NL-92.112.126.90-0744 | 0.016MB
+    password: wwzVn2ZnHfqYa6l8EWh3eY
+    port: 443
+    server: switcher-nick-croquet.freesocks.work
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇷🇺RU-176.32.39.99-0399 | 0.055MB
+    password: 1a87017d0bf57f34
+    port: 30129
+    server: 176.32.39.99
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇷🇺RU-195.58.49.9-0401 | 0.045MB
+    password: 9f3d1a6d31468599
+    port: 20129
+    server: 195.58.49.9
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇷🇺RU-38.60.223.8-0159 | 0.845MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 38.60.223.8
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇷🇺RU-45.139.25.43-0243 | 0.0MB
+    password: 6784aee2-0dfe-474f-8446-480259ff9918
+    port: 442
+    server: ru.safepass.click
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇷🇺RU-45.140.169.216-0397 | 0.058MB
+    password: c5fcdf7829112cb4
+    port: 30120
+    server: 45.140.169.216
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇷🇺RU-45.140.169.244-0403 | 0.207MB
+    password: cfe685726eea2c4b
+    port: 30129
+    server: 45.140.169.244
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇸🇬SG-38.89.142.56-0156 | 3.021MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 38.89.142.56
+    type: ss
+  - cipher: aes-256-cfb
+    name: 🇺🇸US-104.192.226.106-0091 | 56.243MB
+    password: f8f7aCzcPKbsF8p3
+    port: 989
+    server: 104.192.226.106
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-104.200.131.245-0226 | 0.0MB
+    password: aYNeKDMzYQYw4KbUbJA8Wszq
+    port: 31944
+    server: 104.200.131.245
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US-107.172.250.161-0095 | 88.459MB
+    password: QTmLViU4VEmuwbOxUw4IXd
+    port: 59556
+    server: 107.172.250.161
+    type: ss
+  - alterId: 1
+    cipher: auto
+    name: 🇺🇸US-13.248.169.48-0198 | 0.0MB
+    network: ws
+    port: 60001
+    server: pologzcm.3sx.xyz
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1a7eec81-ad52-4f88-a578-7b2f09525271
+    ws-opts:
+      headers:
+        Host: microsoft.com
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇺🇸US-13.248.169.48-0214 | 0.0MB
+    network: ws
+    port: 20008
+    server: pologzcm.3sx.xyz
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1a7eec81-ad52-4f88-a578-7b2f09525271
+    ws-opts:
+      headers:
+        Host: microsoft.com
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇺🇸US-13.248.169.48-0215 | 0.0MB
+    network: ws
+    port: 40001
+    server: pologzcm.3sx.xyz
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1a7eec81-ad52-4f88-a578-7b2f09525271
+    ws-opts:
+      headers:
+        Host: microsoft.com
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇺🇸US-13.248.169.48-0216 | 0.0MB
+    network: ws
+    port: 40002
+    server: pologzcm.3sx.xyz
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1a7eec81-ad52-4f88-a578-7b2f09525271
+    ws-opts:
+      headers:
+        Host: microsoft.com
+      path: /
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-138.199.42.163-0201 | 0.0MB
+    password: n8w4StnbVD9dmXYn4Ajt87EA
+    port: 31572
+    server: 138.199.42.163
+    type: ss
+  - name: 🇺🇸US-143.110.133.216-1604 | 0.012MB
+    password: 8r%3C%5B9%27l6hAO%238ZQi
+    port: 2053
+    server: 143.110.133.216
+    skip-cert-verify: false
+    sni: Koma-YT.PAGeS.Dev
+    type: trojan
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US-149.28.255.6-0097 | 55.079MB
+    password: GyZ5Xo0ht41vYmW3H4
+    port: 816
+    server: 149.28.255.6
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇺🇸US-156.146.38.167-0086 | 82.618MB
+    password: shadowsocks
+    port: 443
+    server: 156.146.38.167
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇺🇸US-156.146.38.169-0090 | 83.997MB
+    password: shadowsocks
+    port: 443
+    server: 156.146.38.169
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇺🇸US-156.146.38.170-0078 | 88.493MB
+    password: shadowsocks
+    port: 443
+    server: 156.146.38.170
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US-167.172.249.115-0149 | 262.469MB
+    password: SUSbr2eLCXmbc64xOHhgEt
+    port: 41195
+    server: 167.172.249.115
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US-173.234.29.2-0102 | 49.795MB
+    password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+    port: 990
+    server: 173.234.29.2
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇺🇸US-173.244.56.6-0096 | 41.801MB
+    password: shadowsocks
+    port: 443
+    server: 173.244.56.6
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇺🇸US-173.244.56.9-0094 | 52.386MB
+    password: shadowsocks
+    port: 443
+    server: 173.244.56.9
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-185.124.240.149-0217 | 0.0MB
+    password: CUndSZnYsPKcu6Kj8THVMBHD
+    port: 39772
+    server: 185.124.240.149
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-185.124.240.159-0218 | 0.0MB
+    password: CUndSZnYsPKcu6Kj8THVMBHD
+    port: 39772
+    server: 185.124.240.159
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-185.124.240.159-0219 | 0.0MB
+    password: DKXfWwc4ebscpXTKpbt85rSH
+    port: 38742
+    server: 185.124.240.159
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-198.147.22.87-0221 | 0.0MB
+    password: x23Z4LGkGDkThZ9Kaz4DURQp
+    port: 40093
+    server: 198.147.22.87
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-198.147.22.87-0227 | 0.0MB
+    password: CMduaFXddcQbwNAAs7xFDnc8
+    port: 33148
+    server: 198.147.22.87
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-207.244.67.149-0222 | 0.0MB
+    password: x23Z4LGkGDkThZ9Kaz4DURQp
+    port: 40093
+    server: 207.244.67.149
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-207.244.67.149-0228 | 0.0MB
+    password: CUndSZnYsPKcu6Kj8THVMBHD
+    port: 39772
+    server: 207.244.67.149
+    type: ss
+  - alterId: 0
+    cipher: auto
+    name: 🇺🇸US-23.22.52.7-0246 | 0.0MB
+    network: ws
+    port: 443
+    server: ac2088.herokuapp.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: d1babe08-f8ac-490b-b66f-9be27467f3cc
+    ws-opts:
+      headers:
+        Host: ac2088.herokuapp.com
+      path: /
+  - alterId: 64
+    cipher: auto
+    name: 🇺🇸US-23.224.31.210-0229 | 0.0MB
+    network: ws
+    port: 443
+    server: 23.224.31.210
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 4aa50ee1-1a3c-4ab5-8f4a-998f8ccedd06
+    ws-opts:
+      headers:
+        Host: www.53933374.xyz
+      path: /
+  - alterId: 64
+    cipher: auto
+    name: 🇺🇸US-23.224.69.3-0230 | 0.0MB
+    network: ws
+    port: 443
+    server: 23.224.69.3
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 538d3b28-f335-4a0a-bda8-b5065fb1bfb7
+    ws-opts:
+      headers:
+        Host: www.39930935.xyz
+      path: /
+  - alterId: 64
+    cipher: auto
+    name: 🇺🇸US-23.224.8.82-0231 | 0.0MB
+    network: ws
+    port: 443
+    server: 23.224.8.82
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 74e4c336-aaa3-4c41-9a0d-bea94e71833b
+    ws-opts:
+      headers:
+        Host: www.78651322.xyz
+      path: /
+  - alterId: 64
+    cipher: auto
+    name: 🇺🇸US-23.225.57.203-0233 | 0.0MB
+    network: ws
+    port: 443
+    server: 23.225.57.203
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 811782d9-6cdb-45dd-9448-1ec4c47ad564
+    ws-opts:
+      headers:
+        Host: www.34428394.xyz
+      path: /
+  - cipher: aes-128-gcm
+    name: 🇺🇸US-37.19.198.236-0060 | 130.128MB
+    password: shadowsocks
+    port: 443
+    server: 37.19.198.236
+    type: ss
+  - cipher: aes-128-gcm
+    name: 🇺🇸US-37.19.198.244-0073 | 265.784MB
+    password: shadowsocks
+    port: 443
+    server: 37.19.198.244
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US-38.135.24.131-0140 | 1.302MB
+    password: hbGrpfvNrJsUmKmPbR3iY2
+    port: 443
+    server: tinkered-pennies-puppies.freesocks.work
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-38.68.135.18-0242 | 0.0MB
+    password: KixLvKzwjekG00rm
+    port: 5500
+    server: 38.68.135.18
+    type: ss
+  - cipher: aes-256-gcm
+    name: 🇺🇸US-38.75.136.102-5352 | 0.013MB
+    password: zDNVedRFPQexG9v
+    port: 6379
+    server: 38.75.136.102
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US-45.55.40.127-0059 | 241.647MB
+    password: elTuo73FsQwO90EbLo96Ve
+    port: 49726
+    server: 45.55.40.127
+    type: ss
+  - alterId: 64
+    cipher: auto
+    name: 🇺🇸US-45.58.145.209-0235 | 0.0MB
+    network: ws
+    port: 443
+    server: 45.58.145.209
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: 5f3d2caf-55b6-4af2-9183-329602a3fee0
+    ws-opts:
+      headers:
+        Host: www.12387703.xyz
+      path: /
+  - alterId: 0
+    cipher: auto
+    name: 🇺🇸US-54.205.8.205-0240 | 0.0MB
+    network: ws
+    port: 443
+    server: ac2077.herokuapp.com
+    skip-cert-verify: false
+    tls: true
+    type: vmess
+    uuid: d1babe08-f8ac-490b-b66f-9be27467f3cc
+    ws-opts:
+      headers:
+        Host: ac2077.herokuapp.com
+      path: /
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US-71.19.148.74-0179 | 0.056MB
+    password: gqkUCvmeOTghYJXF1YIuk5
+    port: 443
+    server: 71.19.148.74
+    type: ss
+  - cipher: chacha20-ietf-poly1305
+    name: 🇺🇸US-71.19.148.74-0186 | 0.07MB
+    password: XUMTygEM1jVYIvysXKqA5T
+    port: 443
+    server: hackney-latest-strike.freesocks.work
+    type: ss
+  - alterId: 1
+    cipher: auto
+    name: 🇺🇸US-76.223.54.146-0211 | 0.0MB
+    network: ws
+    port: 20006
+    server: pologzcm.3sx.xyz
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1a7eec81-ad52-4f88-a578-7b2f09525271
+    ws-opts:
+      headers:
+        Host: microsoft.com
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇺🇸US-76.223.54.146-0212 | 0.0MB
+    network: ws
+    port: 20002
+    server: pologzcm.3sx.xyz
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1a7eec81-ad52-4f88-a578-7b2f09525271
+    ws-opts:
+      headers:
+        Host: microsoft.com
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇺🇸US-76.223.54.146-0213 | 0.0MB
+    network: ws
+    port: 20001
+    server: pologzcm.3sx.xyz
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1a7eec81-ad52-4f88-a578-7b2f09525271
+    ws-opts:
+      headers:
+        Host: microsoft.com
+      path: /
+  - alterId: 1
+    cipher: auto
+    name: 🇺🇸US-76.223.54.146-0220 | 0.0MB
+    network: ws
+    port: 10002
+    server: pologzcm.3sx.xyz
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    uuid: 1a7eec81-ad52-4f88-a578-7b2f09525271
+    ws-opts:
+      headers:
+        Host: microsoft.com
+      path: /
+proxy-groups:
+  - interval: 300
+    name: 🚗自动切换
+    proxies:
+      - AE-147.78.0.182-0118 | 29.905MB
+      - AR-190.103.176.32-0100 | 56.851MB
+      - AT-37.235.56.69-0168 | 0.626MB
+      - AT-37.235.56.69-0169 | 0.486MB
+      - AZ-62.212.239.53-0223 | 0.0MB
+      - BE-192.71.249.78-0154 | 0.18MB
+      - BG-89.44.197.181-5084 | 24.596MB
+      - BO-185.93.173.60-0165 | 0.173MB
+      - BR-38.54.57.90-0166 | 0.097MB
+      - CO-154.223.16.212-0153 | 0.252MB
+      - CY-45.15.185.70-0187 | 0.329MB
+      - EC-185.47.253.227-0181 | 0.349MB
+      - EC-38.165.231.25-0123 | 81.772MB
+      - FI-193.47.60.186-0114 | 28.05MB
+      - HR-46.183.184.60-0161 | 1.3MB
+      - IE-46.137.15.86-0224 | 0.0MB
+      - IT-176.126.83.158-0173 | 0.2MB
+      - LT-193.135.174.135-0147 | 0.728MB
+      - LV-46.183.217.204-0113 | 34.26MB
+      - MA-154.70.207.97-0160 | 0.225MB
+      - MA-188.214.157.30-0188 | 0.017MB
+      - MA-188.214.157.58-0178 | 0.047MB
+      - MD-94.131.108.36-0119 | 0.0MB
+      - MK-46.183.185.37-0171 | 1.92MB
+      - MT-171.22.254.17-0099 | 50.733MB
+      - MU-154.127.50.138-0204 | 0.0MB
+      - PA-138.186.142.80-0101 | 42.767MB
+      - PA-138.186.142.81-0098 | 45.24MB
+      - PE-138.186.143.32-0167 | 0.966MB
+      - PE-138.186.143.32-0170 | 0.335MB
+      - PK-156.59.243.6-0163 | 0.237MB
+      - PT-185.113.143.186-0128 | 14.494MB
+      - PY-38.165.233.93-0134 | 2.997MB
+      - RELAY-104.19.192.19-0225 | 0.0MB
+      - RELAY-104.19.45.116-0199 | 0.0MB
+      - RELAY-104.21.49.65-0194 | 0.0MB
+      - SC-154.205.146.153-0234 | 0.02MB
+      - SC-154.205.150.157-0150 | 0.936MB
+      - SC-154.205.153.107-0158 | 0.493MB
+      - SC-154.223.20.79-0184 | 0.327MB
+      - SC-154.223.20.79-0185 | 0.211MB
+      - SC-154.90.62.168-0164 | 1.004MB
+      - SC-154.90.63.177-0145 | 2.134MB
+      - SI-192.71.244.150-0176 | 0.383MB
+      - VN-103.163.218.2-0155 | 2.353MB
+      - ZA-102.133.165.160-0125 | 10.862MB
+      - ZA-102.37.156.224-0124 | 11.937MB
+      - ZA-156.38.168.58-0108 | 38.403MB
+      - 🇨🇦CA-134.195.198.147-6975 | 30.201MB
+      - 🇨🇦CA-137.184.174.93-0063 | 89.174MB
+      - 🇨🇦CA-196.247.59.154-0193 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-0141 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-6973 | 9.068MB
+      - 🇨🇦CA-23.95.76.59-0121 | 18.239MB
+      - 🇨🇦CA-45.154.204.7-0122 | 16.277MB
+      - 🇨🇦CA-79.127.200.169-0061 | 126.987MB
+      - 🇨🇦CA-79.127.233.170-0062 | 115.633MB
+      - 🇨🇦CA-85.208.108.20-0241 | 0.0MB
+      - 🇨🇳CN-111.6.78.248-0200 | 0.0MB
+      - 🇨🇳TW-111.248.69.4-0130 | 4.121MB
+      - 🇨🇳TW-111.248.87.48-0139 | 0.0MB
+      - 🇨🇳TW-111.248.95.242-0245 | 3.023MB
+      - 🇨🇳TW-114.45.177.19-0138 | 0.0MB
+      - 🇨🇳TW-185.189.160.105-0148 | 2.663MB
+      - 🇨🇳TW-223.165.4.173-0238 | 0.016MB
+      - 🇨🇳TW-36.224.130.127-0133 | 0.0MB
+      - 🇨🇳TW-36.224.139.206-0152 | 0.012MB
+      - 🇨🇳TW-36.228.133.47-0135 | 4.486MB
+      - 🇨🇳TW-36.230.2.123-0244 | 0.0MB
+      - 🇨🇳TW-61.231.49.246-0196 | 0.0MB
+      - 🇩🇪DE-38.60.250.107-0174 | 0.034MB
+      - 🇩🇪DE-8.209.74.72-0115 | 31.056MB
+      - 🇩🇰DK-192.36.27.94-0137 | 1.933MB
+      - 🇪🇸ES-37.143.130.203-0191 | 0.0MB
+      - 🇪🇸ES-45.154.206.192-0136 | 0.508MB
+      - 🇬🇧GB-138.68.153.223-0103 | 41.764MB
+      - 🇬🇧GB-141.98.101.178-0116 | 27.104MB
+      - 🇬🇧GB-141.98.101.182-0117 | 20.155MB
+      - 🇬🇧GB-146.70.61.37-0092 | 32.934MB
+      - 🇬🇧GB-51.11.9.239-0104 | 37.801MB
+      - 🇬🇧GB-51.11.9.239-0106 | 37.483MB
+      - 🇬🇧GB-51.11.9.239-0107 | 37.218MB
+      - 🇬🇧GB-51.11.9.239-0110 | 37.158MB
+      - 🇬🇧GB-82.38.31.122-0248 | 0.0MB
+      - 🇬🇧GB-82.38.31.124-0249 | 0.0MB
+      - 🇬🇧GB-82.38.31.149-0083 | 84.797MB
+      - 🇬🇧GB-82.38.31.155-0079 | 80.915MB
+      - 🇬🇧GB-82.38.31.176-0070 | 84.704MB
+      - 🇬🇧GB-82.38.31.179-0175 | 68.98MB
+      - 🇬🇧GB-82.38.31.184-0177 | 0.223MB
+      - 🇬🇧GB-82.38.31.186-0067 | 70.342MB
+      - 🇬🇧GB-82.38.31.187-0064 | 89.762MB
+      - 🇬🇧GB-82.38.31.189-0085 | 90.007MB
+      - 🇬🇧GB-82.38.31.190-0068 | 85.015MB
+      - 🇬🇧GB-82.38.31.191-0071 | 88.459MB
+      - 🇬🇧GB-82.38.31.194-0072 | 91.284MB
+      - 🇬🇧GB-82.38.31.199-0172 | 0.29MB
+      - 🇬🇧GB-82.38.31.202-0076 | 91.069MB
+      - 🇬🇧GB-82.38.31.205-0080 | 92.34MB
+      - 🇬🇧GB-82.38.31.208-0075 | 89.972MB
+      - 🇬🇧GB-82.38.31.210-0077 | 90.358MB
+      - 🇬🇧GB-82.38.31.214-0065 | 89.106MB
+      - 🇬🇧GB-82.38.31.217-0082 | 89.832MB
+      - 🇬🇧GB-82.38.31.218-0069 | 83.603MB
+      - 🇬🇧GB-82.38.31.35-0074 | 87.821MB
+      - 🇬🇧GB-82.38.31.61-0250 | 0.0MB
+      - 🇭🇰HK-103.149.182.105-0203 | 0.0MB
+      - 🇭🇰HK-112.213.102.188-0143 | 0.772MB
+      - 🇭🇰HK-18.167.90.167-0205 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0206 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0207 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0208 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0209 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0210 | 0.0MB
+      - 🇭🇰HK-203.23.128.33-0112 | 32.953MB
+      - 🇭🇰HK-47.243.135.74-5149 | 0.189MB
+      - 🇭🇰HK-47.244.120.197-0192 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-0237 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-5148 | 0.017MB
+      - 🇭🇰HK-47.244.120.197-5150 | 0.013MB
+      - 🇭🇰HK-47.76.254.70-0251 | 0.13MB
+      - 🇮🇳IN-134.209.147.198-0182 | 0.173MB
+      - 🇮🇳IN-209.182.232.30-0126 | 9.81MB
+      - 🇯🇵JP-149.22.87.204-0120 | 20.358MB
+      - 🇯🇵JP-168.138.43.75-0151 | 0.006MB
+      - 🇯🇵JP-168.138.43.75-5157 | 3.546MB
+      - 🇰🇷KR-141.164.45.187-0132 | 0.148MB
+      - 🇰🇷KR-141.164.45.187-0202 | 0.048MB
+      - 🇰🇷KR-152.67.208.31-0129 | 7.315MB
+      - 🇰🇷KR-152.67.218.38-0131 | 3.039MB
+      - 🇰🇷KR-152.67.218.38-0162 | 4.944MB
+      - 🇰🇷KR-203.32.26.24-0402 | 0.031MB
+      - 🇰🇷KR-211.178.105.134-0157 | 0.022MB
+      - 🇰🇷KR-218.237.185.230-0146 | 0.093MB
+      - 🇰🇷KR-218.237.185.230-0180 | 1.255MB
+      - 🇰🇷KR-221.139.79.57-0189 | 0.094MB
+      - 🇲🇾MY-47.250.45.234-0190 | 0.0MB
+      - 🇳🇱NL-109.201.152.181-0081 | 64.52MB
+      - 🇳🇱NL-159.223.236.36-0111 | 37.087MB
+      - 🇳🇱NL-193.29.139.157-0066 | 88.425MB
+      - 🇳🇱NL-193.29.139.179-0087 | 0.18MB
+      - 🇳🇱NL-193.29.139.189-0084 | 92.933MB
+      - 🇳🇱NL-193.29.139.202-0247 | 0.0MB
+      - 🇳🇱NL-193.29.139.206-0093 | 90.854MB
+      - 🇳🇱NL-193.29.139.217-0089 | 86.058MB
+      - 🇳🇱NL-213.109.147.242-0144 | 0.245MB
+      - 🇳🇱NL-51.15.23.166-0088 | 55.157MB
+      - 🇳🇱NL-51.15.23.63-0142 | 1.997MB
+      - 🇳🇱NL-79.127.227.53-0105 | 1.477MB
+      - 🇳🇱NL-92.112.126.90-0236 | 0.0MB
+      - 🇳🇱NL-92.112.126.90-0744 | 0.016MB
+      - 🇷🇺RU-176.32.39.99-0399 | 0.055MB
+      - 🇷🇺RU-195.58.49.9-0401 | 0.045MB
+      - 🇷🇺RU-38.60.223.8-0159 | 0.845MB
+      - 🇷🇺RU-45.139.25.43-0243 | 0.0MB
+      - 🇷🇺RU-45.140.169.216-0397 | 0.058MB
+      - 🇷🇺RU-45.140.169.244-0403 | 0.207MB
+      - 🇸🇬SG-38.89.142.56-0156 | 3.021MB
+      - 🇺🇸US-104.192.226.106-0091 | 56.243MB
+      - 🇺🇸US-104.200.131.245-0226 | 0.0MB
+      - 🇺🇸US-107.172.250.161-0095 | 88.459MB
+      - 🇺🇸US-13.248.169.48-0198 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0214 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0215 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0216 | 0.0MB
+      - 🇺🇸US-138.199.42.163-0201 | 0.0MB
+      - 🇺🇸US-143.110.133.216-1604 | 0.012MB
+      - 🇺🇸US-149.28.255.6-0097 | 55.079MB
+      - 🇺🇸US-156.146.38.167-0086 | 82.618MB
+      - 🇺🇸US-156.146.38.169-0090 | 83.997MB
+      - 🇺🇸US-156.146.38.170-0078 | 88.493MB
+      - 🇺🇸US-167.172.249.115-0149 | 262.469MB
+      - 🇺🇸US-173.234.29.2-0102 | 49.795MB
+      - 🇺🇸US-173.244.56.6-0096 | 41.801MB
+      - 🇺🇸US-173.244.56.9-0094 | 52.386MB
+      - 🇺🇸US-185.124.240.149-0217 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0218 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0219 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0221 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0227 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0222 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0228 | 0.0MB
+      - 🇺🇸US-23.22.52.7-0246 | 0.0MB
+      - 🇺🇸US-23.224.31.210-0229 | 0.0MB
+      - 🇺🇸US-23.224.69.3-0230 | 0.0MB
+      - 🇺🇸US-23.224.8.82-0231 | 0.0MB
+      - 🇺🇸US-23.225.57.203-0233 | 0.0MB
+      - 🇺🇸US-37.19.198.236-0060 | 130.128MB
+      - 🇺🇸US-37.19.198.244-0073 | 265.784MB
+      - 🇺🇸US-38.135.24.131-0140 | 1.302MB
+      - 🇺🇸US-38.68.135.18-0242 | 0.0MB
+      - 🇺🇸US-38.75.136.102-5352 | 0.013MB
+      - 🇺🇸US-45.55.40.127-0059 | 241.647MB
+      - 🇺🇸US-45.58.145.209-0235 | 0.0MB
+      - 🇺🇸US-54.205.8.205-0240 | 0.0MB
+      - 🇺🇸US-71.19.148.74-0179 | 0.056MB
+      - 🇺🇸US-71.19.148.74-0186 | 0.07MB
+      - 🇺🇸US-76.223.54.146-0211 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0212 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0213 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0220 | 0.0MB
+    type: fallback
+    url: http://www.gstatic.com/generate_204
+  - name: 🔰国外流量
+    proxies:
+      - AE-147.78.0.182-0118 | 29.905MB
+      - AR-190.103.176.32-0100 | 56.851MB
+      - AT-37.235.56.69-0168 | 0.626MB
+      - AT-37.235.56.69-0169 | 0.486MB
+      - AZ-62.212.239.53-0223 | 0.0MB
+      - BE-192.71.249.78-0154 | 0.18MB
+      - BG-89.44.197.181-5084 | 24.596MB
+      - BO-185.93.173.60-0165 | 0.173MB
+      - BR-38.54.57.90-0166 | 0.097MB
+      - CO-154.223.16.212-0153 | 0.252MB
+      - CY-45.15.185.70-0187 | 0.329MB
+      - EC-185.47.253.227-0181 | 0.349MB
+      - EC-38.165.231.25-0123 | 81.772MB
+      - FI-193.47.60.186-0114 | 28.05MB
+      - HR-46.183.184.60-0161 | 1.3MB
+      - IE-46.137.15.86-0224 | 0.0MB
+      - IT-176.126.83.158-0173 | 0.2MB
+      - LT-193.135.174.135-0147 | 0.728MB
+      - LV-46.183.217.204-0113 | 34.26MB
+      - MA-154.70.207.97-0160 | 0.225MB
+      - MA-188.214.157.30-0188 | 0.017MB
+      - MA-188.214.157.58-0178 | 0.047MB
+      - MD-94.131.108.36-0119 | 0.0MB
+      - MK-46.183.185.37-0171 | 1.92MB
+      - MT-171.22.254.17-0099 | 50.733MB
+      - MU-154.127.50.138-0204 | 0.0MB
+      - PA-138.186.142.80-0101 | 42.767MB
+      - PA-138.186.142.81-0098 | 45.24MB
+      - PE-138.186.143.32-0167 | 0.966MB
+      - PE-138.186.143.32-0170 | 0.335MB
+      - PK-156.59.243.6-0163 | 0.237MB
+      - PT-185.113.143.186-0128 | 14.494MB
+      - PY-38.165.233.93-0134 | 2.997MB
+      - RELAY-104.19.192.19-0225 | 0.0MB
+      - RELAY-104.19.45.116-0199 | 0.0MB
+      - RELAY-104.21.49.65-0194 | 0.0MB
+      - SC-154.205.146.153-0234 | 0.02MB
+      - SC-154.205.150.157-0150 | 0.936MB
+      - SC-154.205.153.107-0158 | 0.493MB
+      - SC-154.223.20.79-0184 | 0.327MB
+      - SC-154.223.20.79-0185 | 0.211MB
+      - SC-154.90.62.168-0164 | 1.004MB
+      - SC-154.90.63.177-0145 | 2.134MB
+      - SI-192.71.244.150-0176 | 0.383MB
+      - VN-103.163.218.2-0155 | 2.353MB
+      - ZA-102.133.165.160-0125 | 10.862MB
+      - ZA-102.37.156.224-0124 | 11.937MB
+      - ZA-156.38.168.58-0108 | 38.403MB
+      - 🇨🇦CA-134.195.198.147-6975 | 30.201MB
+      - 🇨🇦CA-137.184.174.93-0063 | 89.174MB
+      - 🇨🇦CA-196.247.59.154-0193 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-0141 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-6973 | 9.068MB
+      - 🇨🇦CA-23.95.76.59-0121 | 18.239MB
+      - 🇨🇦CA-45.154.204.7-0122 | 16.277MB
+      - 🇨🇦CA-79.127.200.169-0061 | 126.987MB
+      - 🇨🇦CA-79.127.233.170-0062 | 115.633MB
+      - 🇨🇦CA-85.208.108.20-0241 | 0.0MB
+      - 🇨🇳CN-111.6.78.248-0200 | 0.0MB
+      - 🇨🇳TW-111.248.69.4-0130 | 4.121MB
+      - 🇨🇳TW-111.248.87.48-0139 | 0.0MB
+      - 🇨🇳TW-111.248.95.242-0245 | 3.023MB
+      - 🇨🇳TW-114.45.177.19-0138 | 0.0MB
+      - 🇨🇳TW-185.189.160.105-0148 | 2.663MB
+      - 🇨🇳TW-223.165.4.173-0238 | 0.016MB
+      - 🇨🇳TW-36.224.130.127-0133 | 0.0MB
+      - 🇨🇳TW-36.224.139.206-0152 | 0.012MB
+      - 🇨🇳TW-36.228.133.47-0135 | 4.486MB
+      - 🇨🇳TW-36.230.2.123-0244 | 0.0MB
+      - 🇨🇳TW-61.231.49.246-0196 | 0.0MB
+      - 🇩🇪DE-38.60.250.107-0174 | 0.034MB
+      - 🇩🇪DE-8.209.74.72-0115 | 31.056MB
+      - 🇩🇰DK-192.36.27.94-0137 | 1.933MB
+      - 🇪🇸ES-37.143.130.203-0191 | 0.0MB
+      - 🇪🇸ES-45.154.206.192-0136 | 0.508MB
+      - 🇬🇧GB-138.68.153.223-0103 | 41.764MB
+      - 🇬🇧GB-141.98.101.178-0116 | 27.104MB
+      - 🇬🇧GB-141.98.101.182-0117 | 20.155MB
+      - 🇬🇧GB-146.70.61.37-0092 | 32.934MB
+      - 🇬🇧GB-51.11.9.239-0104 | 37.801MB
+      - 🇬🇧GB-51.11.9.239-0106 | 37.483MB
+      - 🇬🇧GB-51.11.9.239-0107 | 37.218MB
+      - 🇬🇧GB-51.11.9.239-0110 | 37.158MB
+      - 🇬🇧GB-82.38.31.122-0248 | 0.0MB
+      - 🇬🇧GB-82.38.31.124-0249 | 0.0MB
+      - 🇬🇧GB-82.38.31.149-0083 | 84.797MB
+      - 🇬🇧GB-82.38.31.155-0079 | 80.915MB
+      - 🇬🇧GB-82.38.31.176-0070 | 84.704MB
+      - 🇬🇧GB-82.38.31.179-0175 | 68.98MB
+      - 🇬🇧GB-82.38.31.184-0177 | 0.223MB
+      - 🇬🇧GB-82.38.31.186-0067 | 70.342MB
+      - 🇬🇧GB-82.38.31.187-0064 | 89.762MB
+      - 🇬🇧GB-82.38.31.189-0085 | 90.007MB
+      - 🇬🇧GB-82.38.31.190-0068 | 85.015MB
+      - 🇬🇧GB-82.38.31.191-0071 | 88.459MB
+      - 🇬🇧GB-82.38.31.194-0072 | 91.284MB
+      - 🇬🇧GB-82.38.31.199-0172 | 0.29MB
+      - 🇬🇧GB-82.38.31.202-0076 | 91.069MB
+      - 🇬🇧GB-82.38.31.205-0080 | 92.34MB
+      - 🇬🇧GB-82.38.31.208-0075 | 89.972MB
+      - 🇬🇧GB-82.38.31.210-0077 | 90.358MB
+      - 🇬🇧GB-82.38.31.214-0065 | 89.106MB
+      - 🇬🇧GB-82.38.31.217-0082 | 89.832MB
+      - 🇬🇧GB-82.38.31.218-0069 | 83.603MB
+      - 🇬🇧GB-82.38.31.35-0074 | 87.821MB
+      - 🇬🇧GB-82.38.31.61-0250 | 0.0MB
+      - 🇭🇰HK-103.149.182.105-0203 | 0.0MB
+      - 🇭🇰HK-112.213.102.188-0143 | 0.772MB
+      - 🇭🇰HK-18.167.90.167-0205 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0206 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0207 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0208 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0209 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0210 | 0.0MB
+      - 🇭🇰HK-203.23.128.33-0112 | 32.953MB
+      - 🇭🇰HK-47.243.135.74-5149 | 0.189MB
+      - 🇭🇰HK-47.244.120.197-0192 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-0237 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-5148 | 0.017MB
+      - 🇭🇰HK-47.244.120.197-5150 | 0.013MB
+      - 🇭🇰HK-47.76.254.70-0251 | 0.13MB
+      - 🇮🇳IN-134.209.147.198-0182 | 0.173MB
+      - 🇮🇳IN-209.182.232.30-0126 | 9.81MB
+      - 🇯🇵JP-149.22.87.204-0120 | 20.358MB
+      - 🇯🇵JP-168.138.43.75-0151 | 0.006MB
+      - 🇯🇵JP-168.138.43.75-5157 | 3.546MB
+      - 🇰🇷KR-141.164.45.187-0132 | 0.148MB
+      - 🇰🇷KR-141.164.45.187-0202 | 0.048MB
+      - 🇰🇷KR-152.67.208.31-0129 | 7.315MB
+      - 🇰🇷KR-152.67.218.38-0131 | 3.039MB
+      - 🇰🇷KR-152.67.218.38-0162 | 4.944MB
+      - 🇰🇷KR-203.32.26.24-0402 | 0.031MB
+      - 🇰🇷KR-211.178.105.134-0157 | 0.022MB
+      - 🇰🇷KR-218.237.185.230-0146 | 0.093MB
+      - 🇰🇷KR-218.237.185.230-0180 | 1.255MB
+      - 🇰🇷KR-221.139.79.57-0189 | 0.094MB
+      - 🇲🇾MY-47.250.45.234-0190 | 0.0MB
+      - 🇳🇱NL-109.201.152.181-0081 | 64.52MB
+      - 🇳🇱NL-159.223.236.36-0111 | 37.087MB
+      - 🇳🇱NL-193.29.139.157-0066 | 88.425MB
+      - 🇳🇱NL-193.29.139.179-0087 | 0.18MB
+      - 🇳🇱NL-193.29.139.189-0084 | 92.933MB
+      - 🇳🇱NL-193.29.139.202-0247 | 0.0MB
+      - 🇳🇱NL-193.29.139.206-0093 | 90.854MB
+      - 🇳🇱NL-193.29.139.217-0089 | 86.058MB
+      - 🇳🇱NL-213.109.147.242-0144 | 0.245MB
+      - 🇳🇱NL-51.15.23.166-0088 | 55.157MB
+      - 🇳🇱NL-51.15.23.63-0142 | 1.997MB
+      - 🇳🇱NL-79.127.227.53-0105 | 1.477MB
+      - 🇳🇱NL-92.112.126.90-0236 | 0.0MB
+      - 🇳🇱NL-92.112.126.90-0744 | 0.016MB
+      - 🇷🇺RU-176.32.39.99-0399 | 0.055MB
+      - 🇷🇺RU-195.58.49.9-0401 | 0.045MB
+      - 🇷🇺RU-38.60.223.8-0159 | 0.845MB
+      - 🇷🇺RU-45.139.25.43-0243 | 0.0MB
+      - 🇷🇺RU-45.140.169.216-0397 | 0.058MB
+      - 🇷🇺RU-45.140.169.244-0403 | 0.207MB
+      - 🇸🇬SG-38.89.142.56-0156 | 3.021MB
+      - 🇺🇸US-104.192.226.106-0091 | 56.243MB
+      - 🇺🇸US-104.200.131.245-0226 | 0.0MB
+      - 🇺🇸US-107.172.250.161-0095 | 88.459MB
+      - 🇺🇸US-13.248.169.48-0198 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0214 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0215 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0216 | 0.0MB
+      - 🇺🇸US-138.199.42.163-0201 | 0.0MB
+      - 🇺🇸US-143.110.133.216-1604 | 0.012MB
+      - 🇺🇸US-149.28.255.6-0097 | 55.079MB
+      - 🇺🇸US-156.146.38.167-0086 | 82.618MB
+      - 🇺🇸US-156.146.38.169-0090 | 83.997MB
+      - 🇺🇸US-156.146.38.170-0078 | 88.493MB
+      - 🇺🇸US-167.172.249.115-0149 | 262.469MB
+      - 🇺🇸US-173.234.29.2-0102 | 49.795MB
+      - 🇺🇸US-173.244.56.6-0096 | 41.801MB
+      - 🇺🇸US-173.244.56.9-0094 | 52.386MB
+      - 🇺🇸US-185.124.240.149-0217 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0218 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0219 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0221 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0227 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0222 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0228 | 0.0MB
+      - 🇺🇸US-23.22.52.7-0246 | 0.0MB
+      - 🇺🇸US-23.224.31.210-0229 | 0.0MB
+      - 🇺🇸US-23.224.69.3-0230 | 0.0MB
+      - 🇺🇸US-23.224.8.82-0231 | 0.0MB
+      - 🇺🇸US-23.225.57.203-0233 | 0.0MB
+      - 🇺🇸US-37.19.198.236-0060 | 130.128MB
+      - 🇺🇸US-37.19.198.244-0073 | 265.784MB
+      - 🇺🇸US-38.135.24.131-0140 | 1.302MB
+      - 🇺🇸US-38.68.135.18-0242 | 0.0MB
+      - 🇺🇸US-38.75.136.102-5352 | 0.013MB
+      - 🇺🇸US-45.55.40.127-0059 | 241.647MB
+      - 🇺🇸US-45.58.145.209-0235 | 0.0MB
+      - 🇺🇸US-54.205.8.205-0240 | 0.0MB
+      - 🇺🇸US-71.19.148.74-0179 | 0.056MB
+      - 🇺🇸US-71.19.148.74-0186 | 0.07MB
+      - 🇺🇸US-76.223.54.146-0211 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0212 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0213 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0220 | 0.0MB
+      - 🚗自动切换
+      - 🚀直接连接
+    type: select
+  - name: ⚓️其他流量
+    proxies:
+      - 🔰国外流量
+      - 🚀直接连接
+    type: select
+  - name: ✈️Telegram
+    proxies:
+      - 🔰国外流量
+      - AE-147.78.0.182-0118 | 29.905MB
+      - AR-190.103.176.32-0100 | 56.851MB
+      - AT-37.235.56.69-0168 | 0.626MB
+      - AT-37.235.56.69-0169 | 0.486MB
+      - AZ-62.212.239.53-0223 | 0.0MB
+      - BE-192.71.249.78-0154 | 0.18MB
+      - BG-89.44.197.181-5084 | 24.596MB
+      - BO-185.93.173.60-0165 | 0.173MB
+      - BR-38.54.57.90-0166 | 0.097MB
+      - CO-154.223.16.212-0153 | 0.252MB
+      - CY-45.15.185.70-0187 | 0.329MB
+      - EC-185.47.253.227-0181 | 0.349MB
+      - EC-38.165.231.25-0123 | 81.772MB
+      - FI-193.47.60.186-0114 | 28.05MB
+      - HR-46.183.184.60-0161 | 1.3MB
+      - IE-46.137.15.86-0224 | 0.0MB
+      - IT-176.126.83.158-0173 | 0.2MB
+      - LT-193.135.174.135-0147 | 0.728MB
+      - LV-46.183.217.204-0113 | 34.26MB
+      - MA-154.70.207.97-0160 | 0.225MB
+      - MA-188.214.157.30-0188 | 0.017MB
+      - MA-188.214.157.58-0178 | 0.047MB
+      - MD-94.131.108.36-0119 | 0.0MB
+      - MK-46.183.185.37-0171 | 1.92MB
+      - MT-171.22.254.17-0099 | 50.733MB
+      - MU-154.127.50.138-0204 | 0.0MB
+      - PA-138.186.142.80-0101 | 42.767MB
+      - PA-138.186.142.81-0098 | 45.24MB
+      - PE-138.186.143.32-0167 | 0.966MB
+      - PE-138.186.143.32-0170 | 0.335MB
+      - PK-156.59.243.6-0163 | 0.237MB
+      - PT-185.113.143.186-0128 | 14.494MB
+      - PY-38.165.233.93-0134 | 2.997MB
+      - RELAY-104.19.192.19-0225 | 0.0MB
+      - RELAY-104.19.45.116-0199 | 0.0MB
+      - RELAY-104.21.49.65-0194 | 0.0MB
+      - SC-154.205.146.153-0234 | 0.02MB
+      - SC-154.205.150.157-0150 | 0.936MB
+      - SC-154.205.153.107-0158 | 0.493MB
+      - SC-154.223.20.79-0184 | 0.327MB
+      - SC-154.223.20.79-0185 | 0.211MB
+      - SC-154.90.62.168-0164 | 1.004MB
+      - SC-154.90.63.177-0145 | 2.134MB
+      - SI-192.71.244.150-0176 | 0.383MB
+      - VN-103.163.218.2-0155 | 2.353MB
+      - ZA-102.133.165.160-0125 | 10.862MB
+      - ZA-102.37.156.224-0124 | 11.937MB
+      - ZA-156.38.168.58-0108 | 38.403MB
+      - 🇨🇦CA-134.195.198.147-6975 | 30.201MB
+      - 🇨🇦CA-137.184.174.93-0063 | 89.174MB
+      - 🇨🇦CA-196.247.59.154-0193 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-0141 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-6973 | 9.068MB
+      - 🇨🇦CA-23.95.76.59-0121 | 18.239MB
+      - 🇨🇦CA-45.154.204.7-0122 | 16.277MB
+      - 🇨🇦CA-79.127.200.169-0061 | 126.987MB
+      - 🇨🇦CA-79.127.233.170-0062 | 115.633MB
+      - 🇨🇦CA-85.208.108.20-0241 | 0.0MB
+      - 🇨🇳CN-111.6.78.248-0200 | 0.0MB
+      - 🇨🇳TW-111.248.69.4-0130 | 4.121MB
+      - 🇨🇳TW-111.248.87.48-0139 | 0.0MB
+      - 🇨🇳TW-111.248.95.242-0245 | 3.023MB
+      - 🇨🇳TW-114.45.177.19-0138 | 0.0MB
+      - 🇨🇳TW-185.189.160.105-0148 | 2.663MB
+      - 🇨🇳TW-223.165.4.173-0238 | 0.016MB
+      - 🇨🇳TW-36.224.130.127-0133 | 0.0MB
+      - 🇨🇳TW-36.224.139.206-0152 | 0.012MB
+      - 🇨🇳TW-36.228.133.47-0135 | 4.486MB
+      - 🇨🇳TW-36.230.2.123-0244 | 0.0MB
+      - 🇨🇳TW-61.231.49.246-0196 | 0.0MB
+      - 🇩🇪DE-38.60.250.107-0174 | 0.034MB
+      - 🇩🇪DE-8.209.74.72-0115 | 31.056MB
+      - 🇩🇰DK-192.36.27.94-0137 | 1.933MB
+      - 🇪🇸ES-37.143.130.203-0191 | 0.0MB
+      - 🇪🇸ES-45.154.206.192-0136 | 0.508MB
+      - 🇬🇧GB-138.68.153.223-0103 | 41.764MB
+      - 🇬🇧GB-141.98.101.178-0116 | 27.104MB
+      - 🇬🇧GB-141.98.101.182-0117 | 20.155MB
+      - 🇬🇧GB-146.70.61.37-0092 | 32.934MB
+      - 🇬🇧GB-51.11.9.239-0104 | 37.801MB
+      - 🇬🇧GB-51.11.9.239-0106 | 37.483MB
+      - 🇬🇧GB-51.11.9.239-0107 | 37.218MB
+      - 🇬🇧GB-51.11.9.239-0110 | 37.158MB
+      - 🇬🇧GB-82.38.31.122-0248 | 0.0MB
+      - 🇬🇧GB-82.38.31.124-0249 | 0.0MB
+      - 🇬🇧GB-82.38.31.149-0083 | 84.797MB
+      - 🇬🇧GB-82.38.31.155-0079 | 80.915MB
+      - 🇬🇧GB-82.38.31.176-0070 | 84.704MB
+      - 🇬🇧GB-82.38.31.179-0175 | 68.98MB
+      - 🇬🇧GB-82.38.31.184-0177 | 0.223MB
+      - 🇬🇧GB-82.38.31.186-0067 | 70.342MB
+      - 🇬🇧GB-82.38.31.187-0064 | 89.762MB
+      - 🇬🇧GB-82.38.31.189-0085 | 90.007MB
+      - 🇬🇧GB-82.38.31.190-0068 | 85.015MB
+      - 🇬🇧GB-82.38.31.191-0071 | 88.459MB
+      - 🇬🇧GB-82.38.31.194-0072 | 91.284MB
+      - 🇬🇧GB-82.38.31.199-0172 | 0.29MB
+      - 🇬🇧GB-82.38.31.202-0076 | 91.069MB
+      - 🇬🇧GB-82.38.31.205-0080 | 92.34MB
+      - 🇬🇧GB-82.38.31.208-0075 | 89.972MB
+      - 🇬🇧GB-82.38.31.210-0077 | 90.358MB
+      - 🇬🇧GB-82.38.31.214-0065 | 89.106MB
+      - 🇬🇧GB-82.38.31.217-0082 | 89.832MB
+      - 🇬🇧GB-82.38.31.218-0069 | 83.603MB
+      - 🇬🇧GB-82.38.31.35-0074 | 87.821MB
+      - 🇬🇧GB-82.38.31.61-0250 | 0.0MB
+      - 🇭🇰HK-103.149.182.105-0203 | 0.0MB
+      - 🇭🇰HK-112.213.102.188-0143 | 0.772MB
+      - 🇭🇰HK-18.167.90.167-0205 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0206 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0207 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0208 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0209 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0210 | 0.0MB
+      - 🇭🇰HK-203.23.128.33-0112 | 32.953MB
+      - 🇭🇰HK-47.243.135.74-5149 | 0.189MB
+      - 🇭🇰HK-47.244.120.197-0192 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-0237 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-5148 | 0.017MB
+      - 🇭🇰HK-47.244.120.197-5150 | 0.013MB
+      - 🇭🇰HK-47.76.254.70-0251 | 0.13MB
+      - 🇮🇳IN-134.209.147.198-0182 | 0.173MB
+      - 🇮🇳IN-209.182.232.30-0126 | 9.81MB
+      - 🇯🇵JP-149.22.87.204-0120 | 20.358MB
+      - 🇯🇵JP-168.138.43.75-0151 | 0.006MB
+      - 🇯🇵JP-168.138.43.75-5157 | 3.546MB
+      - 🇰🇷KR-141.164.45.187-0132 | 0.148MB
+      - 🇰🇷KR-141.164.45.187-0202 | 0.048MB
+      - 🇰🇷KR-152.67.208.31-0129 | 7.315MB
+      - 🇰🇷KR-152.67.218.38-0131 | 3.039MB
+      - 🇰🇷KR-152.67.218.38-0162 | 4.944MB
+      - 🇰🇷KR-203.32.26.24-0402 | 0.031MB
+      - 🇰🇷KR-211.178.105.134-0157 | 0.022MB
+      - 🇰🇷KR-218.237.185.230-0146 | 0.093MB
+      - 🇰🇷KR-218.237.185.230-0180 | 1.255MB
+      - 🇰🇷KR-221.139.79.57-0189 | 0.094MB
+      - 🇲🇾MY-47.250.45.234-0190 | 0.0MB
+      - 🇳🇱NL-109.201.152.181-0081 | 64.52MB
+      - 🇳🇱NL-159.223.236.36-0111 | 37.087MB
+      - 🇳🇱NL-193.29.139.157-0066 | 88.425MB
+      - 🇳🇱NL-193.29.139.179-0087 | 0.18MB
+      - 🇳🇱NL-193.29.139.189-0084 | 92.933MB
+      - 🇳🇱NL-193.29.139.202-0247 | 0.0MB
+      - 🇳🇱NL-193.29.139.206-0093 | 90.854MB
+      - 🇳🇱NL-193.29.139.217-0089 | 86.058MB
+      - 🇳🇱NL-213.109.147.242-0144 | 0.245MB
+      - 🇳🇱NL-51.15.23.166-0088 | 55.157MB
+      - 🇳🇱NL-51.15.23.63-0142 | 1.997MB
+      - 🇳🇱NL-79.127.227.53-0105 | 1.477MB
+      - 🇳🇱NL-92.112.126.90-0236 | 0.0MB
+      - 🇳🇱NL-92.112.126.90-0744 | 0.016MB
+      - 🇷🇺RU-176.32.39.99-0399 | 0.055MB
+      - 🇷🇺RU-195.58.49.9-0401 | 0.045MB
+      - 🇷🇺RU-38.60.223.8-0159 | 0.845MB
+      - 🇷🇺RU-45.139.25.43-0243 | 0.0MB
+      - 🇷🇺RU-45.140.169.216-0397 | 0.058MB
+      - 🇷🇺RU-45.140.169.244-0403 | 0.207MB
+      - 🇸🇬SG-38.89.142.56-0156 | 3.021MB
+      - 🇺🇸US-104.192.226.106-0091 | 56.243MB
+      - 🇺🇸US-104.200.131.245-0226 | 0.0MB
+      - 🇺🇸US-107.172.250.161-0095 | 88.459MB
+      - 🇺🇸US-13.248.169.48-0198 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0214 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0215 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0216 | 0.0MB
+      - 🇺🇸US-138.199.42.163-0201 | 0.0MB
+      - 🇺🇸US-143.110.133.216-1604 | 0.012MB
+      - 🇺🇸US-149.28.255.6-0097 | 55.079MB
+      - 🇺🇸US-156.146.38.167-0086 | 82.618MB
+      - 🇺🇸US-156.146.38.169-0090 | 83.997MB
+      - 🇺🇸US-156.146.38.170-0078 | 88.493MB
+      - 🇺🇸US-167.172.249.115-0149 | 262.469MB
+      - 🇺🇸US-173.234.29.2-0102 | 49.795MB
+      - 🇺🇸US-173.244.56.6-0096 | 41.801MB
+      - 🇺🇸US-173.244.56.9-0094 | 52.386MB
+      - 🇺🇸US-185.124.240.149-0217 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0218 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0219 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0221 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0227 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0222 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0228 | 0.0MB
+      - 🇺🇸US-23.22.52.7-0246 | 0.0MB
+      - 🇺🇸US-23.224.31.210-0229 | 0.0MB
+      - 🇺🇸US-23.224.69.3-0230 | 0.0MB
+      - 🇺🇸US-23.224.8.82-0231 | 0.0MB
+      - 🇺🇸US-23.225.57.203-0233 | 0.0MB
+      - 🇺🇸US-37.19.198.236-0060 | 130.128MB
+      - 🇺🇸US-37.19.198.244-0073 | 265.784MB
+      - 🇺🇸US-38.135.24.131-0140 | 1.302MB
+      - 🇺🇸US-38.68.135.18-0242 | 0.0MB
+      - 🇺🇸US-38.75.136.102-5352 | 0.013MB
+      - 🇺🇸US-45.55.40.127-0059 | 241.647MB
+      - 🇺🇸US-45.58.145.209-0235 | 0.0MB
+      - 🇺🇸US-54.205.8.205-0240 | 0.0MB
+      - 🇺🇸US-71.19.148.74-0179 | 0.056MB
+      - 🇺🇸US-71.19.148.74-0186 | 0.07MB
+      - 🇺🇸US-76.223.54.146-0211 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0212 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0213 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0220 | 0.0MB
+    type: select
+  - name: 🎬Youtube
+    proxies:
+      - 🔰国外流量
+      - AE-147.78.0.182-0118 | 29.905MB
+      - AR-190.103.176.32-0100 | 56.851MB
+      - AT-37.235.56.69-0168 | 0.626MB
+      - AT-37.235.56.69-0169 | 0.486MB
+      - AZ-62.212.239.53-0223 | 0.0MB
+      - BE-192.71.249.78-0154 | 0.18MB
+      - BG-89.44.197.181-5084 | 24.596MB
+      - BO-185.93.173.60-0165 | 0.173MB
+      - BR-38.54.57.90-0166 | 0.097MB
+      - CO-154.223.16.212-0153 | 0.252MB
+      - CY-45.15.185.70-0187 | 0.329MB
+      - EC-185.47.253.227-0181 | 0.349MB
+      - EC-38.165.231.25-0123 | 81.772MB
+      - FI-193.47.60.186-0114 | 28.05MB
+      - HR-46.183.184.60-0161 | 1.3MB
+      - IE-46.137.15.86-0224 | 0.0MB
+      - IT-176.126.83.158-0173 | 0.2MB
+      - LT-193.135.174.135-0147 | 0.728MB
+      - LV-46.183.217.204-0113 | 34.26MB
+      - MA-154.70.207.97-0160 | 0.225MB
+      - MA-188.214.157.30-0188 | 0.017MB
+      - MA-188.214.157.58-0178 | 0.047MB
+      - MD-94.131.108.36-0119 | 0.0MB
+      - MK-46.183.185.37-0171 | 1.92MB
+      - MT-171.22.254.17-0099 | 50.733MB
+      - MU-154.127.50.138-0204 | 0.0MB
+      - PA-138.186.142.80-0101 | 42.767MB
+      - PA-138.186.142.81-0098 | 45.24MB
+      - PE-138.186.143.32-0167 | 0.966MB
+      - PE-138.186.143.32-0170 | 0.335MB
+      - PK-156.59.243.6-0163 | 0.237MB
+      - PT-185.113.143.186-0128 | 14.494MB
+      - PY-38.165.233.93-0134 | 2.997MB
+      - RELAY-104.19.192.19-0225 | 0.0MB
+      - RELAY-104.19.45.116-0199 | 0.0MB
+      - RELAY-104.21.49.65-0194 | 0.0MB
+      - SC-154.205.146.153-0234 | 0.02MB
+      - SC-154.205.150.157-0150 | 0.936MB
+      - SC-154.205.153.107-0158 | 0.493MB
+      - SC-154.223.20.79-0184 | 0.327MB
+      - SC-154.223.20.79-0185 | 0.211MB
+      - SC-154.90.62.168-0164 | 1.004MB
+      - SC-154.90.63.177-0145 | 2.134MB
+      - SI-192.71.244.150-0176 | 0.383MB
+      - VN-103.163.218.2-0155 | 2.353MB
+      - ZA-102.133.165.160-0125 | 10.862MB
+      - ZA-102.37.156.224-0124 | 11.937MB
+      - ZA-156.38.168.58-0108 | 38.403MB
+      - 🇨🇦CA-134.195.198.147-6975 | 30.201MB
+      - 🇨🇦CA-137.184.174.93-0063 | 89.174MB
+      - 🇨🇦CA-196.247.59.154-0193 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-0141 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-6973 | 9.068MB
+      - 🇨🇦CA-23.95.76.59-0121 | 18.239MB
+      - 🇨🇦CA-45.154.204.7-0122 | 16.277MB
+      - 🇨🇦CA-79.127.200.169-0061 | 126.987MB
+      - 🇨🇦CA-79.127.233.170-0062 | 115.633MB
+      - 🇨🇦CA-85.208.108.20-0241 | 0.0MB
+      - 🇨🇳CN-111.6.78.248-0200 | 0.0MB
+      - 🇨🇳TW-111.248.69.4-0130 | 4.121MB
+      - 🇨🇳TW-111.248.87.48-0139 | 0.0MB
+      - 🇨🇳TW-111.248.95.242-0245 | 3.023MB
+      - 🇨🇳TW-114.45.177.19-0138 | 0.0MB
+      - 🇨🇳TW-185.189.160.105-0148 | 2.663MB
+      - 🇨🇳TW-223.165.4.173-0238 | 0.016MB
+      - 🇨🇳TW-36.224.130.127-0133 | 0.0MB
+      - 🇨🇳TW-36.224.139.206-0152 | 0.012MB
+      - 🇨🇳TW-36.228.133.47-0135 | 4.486MB
+      - 🇨🇳TW-36.230.2.123-0244 | 0.0MB
+      - 🇨🇳TW-61.231.49.246-0196 | 0.0MB
+      - 🇩🇪DE-38.60.250.107-0174 | 0.034MB
+      - 🇩🇪DE-8.209.74.72-0115 | 31.056MB
+      - 🇩🇰DK-192.36.27.94-0137 | 1.933MB
+      - 🇪🇸ES-37.143.130.203-0191 | 0.0MB
+      - 🇪🇸ES-45.154.206.192-0136 | 0.508MB
+      - 🇬🇧GB-138.68.153.223-0103 | 41.764MB
+      - 🇬🇧GB-141.98.101.178-0116 | 27.104MB
+      - 🇬🇧GB-141.98.101.182-0117 | 20.155MB
+      - 🇬🇧GB-146.70.61.37-0092 | 32.934MB
+      - 🇬🇧GB-51.11.9.239-0104 | 37.801MB
+      - 🇬🇧GB-51.11.9.239-0106 | 37.483MB
+      - 🇬🇧GB-51.11.9.239-0107 | 37.218MB
+      - 🇬🇧GB-51.11.9.239-0110 | 37.158MB
+      - 🇬🇧GB-82.38.31.122-0248 | 0.0MB
+      - 🇬🇧GB-82.38.31.124-0249 | 0.0MB
+      - 🇬🇧GB-82.38.31.149-0083 | 84.797MB
+      - 🇬🇧GB-82.38.31.155-0079 | 80.915MB
+      - 🇬🇧GB-82.38.31.176-0070 | 84.704MB
+      - 🇬🇧GB-82.38.31.179-0175 | 68.98MB
+      - 🇬🇧GB-82.38.31.184-0177 | 0.223MB
+      - 🇬🇧GB-82.38.31.186-0067 | 70.342MB
+      - 🇬🇧GB-82.38.31.187-0064 | 89.762MB
+      - 🇬🇧GB-82.38.31.189-0085 | 90.007MB
+      - 🇬🇧GB-82.38.31.190-0068 | 85.015MB
+      - 🇬🇧GB-82.38.31.191-0071 | 88.459MB
+      - 🇬🇧GB-82.38.31.194-0072 | 91.284MB
+      - 🇬🇧GB-82.38.31.199-0172 | 0.29MB
+      - 🇬🇧GB-82.38.31.202-0076 | 91.069MB
+      - 🇬🇧GB-82.38.31.205-0080 | 92.34MB
+      - 🇬🇧GB-82.38.31.208-0075 | 89.972MB
+      - 🇬🇧GB-82.38.31.210-0077 | 90.358MB
+      - 🇬🇧GB-82.38.31.214-0065 | 89.106MB
+      - 🇬🇧GB-82.38.31.217-0082 | 89.832MB
+      - 🇬🇧GB-82.38.31.218-0069 | 83.603MB
+      - 🇬🇧GB-82.38.31.35-0074 | 87.821MB
+      - 🇬🇧GB-82.38.31.61-0250 | 0.0MB
+      - 🇭🇰HK-103.149.182.105-0203 | 0.0MB
+      - 🇭🇰HK-112.213.102.188-0143 | 0.772MB
+      - 🇭🇰HK-18.167.90.167-0205 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0206 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0207 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0208 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0209 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0210 | 0.0MB
+      - 🇭🇰HK-203.23.128.33-0112 | 32.953MB
+      - 🇭🇰HK-47.243.135.74-5149 | 0.189MB
+      - 🇭🇰HK-47.244.120.197-0192 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-0237 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-5148 | 0.017MB
+      - 🇭🇰HK-47.244.120.197-5150 | 0.013MB
+      - 🇭🇰HK-47.76.254.70-0251 | 0.13MB
+      - 🇮🇳IN-134.209.147.198-0182 | 0.173MB
+      - 🇮🇳IN-209.182.232.30-0126 | 9.81MB
+      - 🇯🇵JP-149.22.87.204-0120 | 20.358MB
+      - 🇯🇵JP-168.138.43.75-0151 | 0.006MB
+      - 🇯🇵JP-168.138.43.75-5157 | 3.546MB
+      - 🇰🇷KR-141.164.45.187-0132 | 0.148MB
+      - 🇰🇷KR-141.164.45.187-0202 | 0.048MB
+      - 🇰🇷KR-152.67.208.31-0129 | 7.315MB
+      - 🇰🇷KR-152.67.218.38-0131 | 3.039MB
+      - 🇰🇷KR-152.67.218.38-0162 | 4.944MB
+      - 🇰🇷KR-203.32.26.24-0402 | 0.031MB
+      - 🇰🇷KR-211.178.105.134-0157 | 0.022MB
+      - 🇰🇷KR-218.237.185.230-0146 | 0.093MB
+      - 🇰🇷KR-218.237.185.230-0180 | 1.255MB
+      - 🇰🇷KR-221.139.79.57-0189 | 0.094MB
+      - 🇲🇾MY-47.250.45.234-0190 | 0.0MB
+      - 🇳🇱NL-109.201.152.181-0081 | 64.52MB
+      - 🇳🇱NL-159.223.236.36-0111 | 37.087MB
+      - 🇳🇱NL-193.29.139.157-0066 | 88.425MB
+      - 🇳🇱NL-193.29.139.179-0087 | 0.18MB
+      - 🇳🇱NL-193.29.139.189-0084 | 92.933MB
+      - 🇳🇱NL-193.29.139.202-0247 | 0.0MB
+      - 🇳🇱NL-193.29.139.206-0093 | 90.854MB
+      - 🇳🇱NL-193.29.139.217-0089 | 86.058MB
+      - 🇳🇱NL-213.109.147.242-0144 | 0.245MB
+      - 🇳🇱NL-51.15.23.166-0088 | 55.157MB
+      - 🇳🇱NL-51.15.23.63-0142 | 1.997MB
+      - 🇳🇱NL-79.127.227.53-0105 | 1.477MB
+      - 🇳🇱NL-92.112.126.90-0236 | 0.0MB
+      - 🇳🇱NL-92.112.126.90-0744 | 0.016MB
+      - 🇷🇺RU-176.32.39.99-0399 | 0.055MB
+      - 🇷🇺RU-195.58.49.9-0401 | 0.045MB
+      - 🇷🇺RU-38.60.223.8-0159 | 0.845MB
+      - 🇷🇺RU-45.139.25.43-0243 | 0.0MB
+      - 🇷🇺RU-45.140.169.216-0397 | 0.058MB
+      - 🇷🇺RU-45.140.169.244-0403 | 0.207MB
+      - 🇸🇬SG-38.89.142.56-0156 | 3.021MB
+      - 🇺🇸US-104.192.226.106-0091 | 56.243MB
+      - 🇺🇸US-104.200.131.245-0226 | 0.0MB
+      - 🇺🇸US-107.172.250.161-0095 | 88.459MB
+      - 🇺🇸US-13.248.169.48-0198 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0214 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0215 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0216 | 0.0MB
+      - 🇺🇸US-138.199.42.163-0201 | 0.0MB
+      - 🇺🇸US-143.110.133.216-1604 | 0.012MB
+      - 🇺🇸US-149.28.255.6-0097 | 55.079MB
+      - 🇺🇸US-156.146.38.167-0086 | 82.618MB
+      - 🇺🇸US-156.146.38.169-0090 | 83.997MB
+      - 🇺🇸US-156.146.38.170-0078 | 88.493MB
+      - 🇺🇸US-167.172.249.115-0149 | 262.469MB
+      - 🇺🇸US-173.234.29.2-0102 | 49.795MB
+      - 🇺🇸US-173.244.56.6-0096 | 41.801MB
+      - 🇺🇸US-173.244.56.9-0094 | 52.386MB
+      - 🇺🇸US-185.124.240.149-0217 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0218 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0219 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0221 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0227 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0222 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0228 | 0.0MB
+      - 🇺🇸US-23.22.52.7-0246 | 0.0MB
+      - 🇺🇸US-23.224.31.210-0229 | 0.0MB
+      - 🇺🇸US-23.224.69.3-0230 | 0.0MB
+      - 🇺🇸US-23.224.8.82-0231 | 0.0MB
+      - 🇺🇸US-23.225.57.203-0233 | 0.0MB
+      - 🇺🇸US-37.19.198.236-0060 | 130.128MB
+      - 🇺🇸US-37.19.198.244-0073 | 265.784MB
+      - 🇺🇸US-38.135.24.131-0140 | 1.302MB
+      - 🇺🇸US-38.68.135.18-0242 | 0.0MB
+      - 🇺🇸US-38.75.136.102-5352 | 0.013MB
+      - 🇺🇸US-45.55.40.127-0059 | 241.647MB
+      - 🇺🇸US-45.58.145.209-0235 | 0.0MB
+      - 🇺🇸US-54.205.8.205-0240 | 0.0MB
+      - 🇺🇸US-71.19.148.74-0179 | 0.056MB
+      - 🇺🇸US-71.19.148.74-0186 | 0.07MB
+      - 🇺🇸US-76.223.54.146-0211 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0212 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0213 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0220 | 0.0MB
+    type: select
+  - name: 🎬Netflix
+    proxies:
+      - 🔰国外流量
+    type: select
+  - name: 🎬哔哩哔哩
+    proxies:
+      - 🚀直接连接
+      - AE-147.78.0.182-0118 | 29.905MB
+      - AR-190.103.176.32-0100 | 56.851MB
+      - AT-37.235.56.69-0168 | 0.626MB
+      - AT-37.235.56.69-0169 | 0.486MB
+      - AZ-62.212.239.53-0223 | 0.0MB
+      - BE-192.71.249.78-0154 | 0.18MB
+      - BG-89.44.197.181-5084 | 24.596MB
+      - BO-185.93.173.60-0165 | 0.173MB
+      - BR-38.54.57.90-0166 | 0.097MB
+      - CO-154.223.16.212-0153 | 0.252MB
+      - CY-45.15.185.70-0187 | 0.329MB
+      - EC-185.47.253.227-0181 | 0.349MB
+      - EC-38.165.231.25-0123 | 81.772MB
+      - FI-193.47.60.186-0114 | 28.05MB
+      - HR-46.183.184.60-0161 | 1.3MB
+      - IE-46.137.15.86-0224 | 0.0MB
+      - IT-176.126.83.158-0173 | 0.2MB
+      - LT-193.135.174.135-0147 | 0.728MB
+      - LV-46.183.217.204-0113 | 34.26MB
+      - MA-154.70.207.97-0160 | 0.225MB
+      - MA-188.214.157.30-0188 | 0.017MB
+      - MA-188.214.157.58-0178 | 0.047MB
+      - MD-94.131.108.36-0119 | 0.0MB
+      - MK-46.183.185.37-0171 | 1.92MB
+      - MT-171.22.254.17-0099 | 50.733MB
+      - MU-154.127.50.138-0204 | 0.0MB
+      - PA-138.186.142.80-0101 | 42.767MB
+      - PA-138.186.142.81-0098 | 45.24MB
+      - PE-138.186.143.32-0167 | 0.966MB
+      - PE-138.186.143.32-0170 | 0.335MB
+      - PK-156.59.243.6-0163 | 0.237MB
+      - PT-185.113.143.186-0128 | 14.494MB
+      - PY-38.165.233.93-0134 | 2.997MB
+      - RELAY-104.19.192.19-0225 | 0.0MB
+      - RELAY-104.19.45.116-0199 | 0.0MB
+      - RELAY-104.21.49.65-0194 | 0.0MB
+      - SC-154.205.146.153-0234 | 0.02MB
+      - SC-154.205.150.157-0150 | 0.936MB
+      - SC-154.205.153.107-0158 | 0.493MB
+      - SC-154.223.20.79-0184 | 0.327MB
+      - SC-154.223.20.79-0185 | 0.211MB
+      - SC-154.90.62.168-0164 | 1.004MB
+      - SC-154.90.63.177-0145 | 2.134MB
+      - SI-192.71.244.150-0176 | 0.383MB
+      - VN-103.163.218.2-0155 | 2.353MB
+      - ZA-102.133.165.160-0125 | 10.862MB
+      - ZA-102.37.156.224-0124 | 11.937MB
+      - ZA-156.38.168.58-0108 | 38.403MB
+      - 🇨🇦CA-134.195.198.147-6975 | 30.201MB
+      - 🇨🇦CA-137.184.174.93-0063 | 89.174MB
+      - 🇨🇦CA-196.247.59.154-0193 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-0141 | 0.0MB
+      - 🇨🇦CA-23.162.200.227-6973 | 9.068MB
+      - 🇨🇦CA-23.95.76.59-0121 | 18.239MB
+      - 🇨🇦CA-45.154.204.7-0122 | 16.277MB
+      - 🇨🇦CA-79.127.200.169-0061 | 126.987MB
+      - 🇨🇦CA-79.127.233.170-0062 | 115.633MB
+      - 🇨🇦CA-85.208.108.20-0241 | 0.0MB
+      - 🇨🇳CN-111.6.78.248-0200 | 0.0MB
+      - 🇨🇳TW-111.248.69.4-0130 | 4.121MB
+      - 🇨🇳TW-111.248.87.48-0139 | 0.0MB
+      - 🇨🇳TW-111.248.95.242-0245 | 3.023MB
+      - 🇨🇳TW-114.45.177.19-0138 | 0.0MB
+      - 🇨🇳TW-185.189.160.105-0148 | 2.663MB
+      - 🇨🇳TW-223.165.4.173-0238 | 0.016MB
+      - 🇨🇳TW-36.224.130.127-0133 | 0.0MB
+      - 🇨🇳TW-36.224.139.206-0152 | 0.012MB
+      - 🇨🇳TW-36.228.133.47-0135 | 4.486MB
+      - 🇨🇳TW-36.230.2.123-0244 | 0.0MB
+      - 🇨🇳TW-61.231.49.246-0196 | 0.0MB
+      - 🇩🇪DE-38.60.250.107-0174 | 0.034MB
+      - 🇩🇪DE-8.209.74.72-0115 | 31.056MB
+      - 🇩🇰DK-192.36.27.94-0137 | 1.933MB
+      - 🇪🇸ES-37.143.130.203-0191 | 0.0MB
+      - 🇪🇸ES-45.154.206.192-0136 | 0.508MB
+      - 🇬🇧GB-138.68.153.223-0103 | 41.764MB
+      - 🇬🇧GB-141.98.101.178-0116 | 27.104MB
+      - 🇬🇧GB-141.98.101.182-0117 | 20.155MB
+      - 🇬🇧GB-146.70.61.37-0092 | 32.934MB
+      - 🇬🇧GB-51.11.9.239-0104 | 37.801MB
+      - 🇬🇧GB-51.11.9.239-0106 | 37.483MB
+      - 🇬🇧GB-51.11.9.239-0107 | 37.218MB
+      - 🇬🇧GB-51.11.9.239-0110 | 37.158MB
+      - 🇬🇧GB-82.38.31.122-0248 | 0.0MB
+      - 🇬🇧GB-82.38.31.124-0249 | 0.0MB
+      - 🇬🇧GB-82.38.31.149-0083 | 84.797MB
+      - 🇬🇧GB-82.38.31.155-0079 | 80.915MB
+      - 🇬🇧GB-82.38.31.176-0070 | 84.704MB
+      - 🇬🇧GB-82.38.31.179-0175 | 68.98MB
+      - 🇬🇧GB-82.38.31.184-0177 | 0.223MB
+      - 🇬🇧GB-82.38.31.186-0067 | 70.342MB
+      - 🇬🇧GB-82.38.31.187-0064 | 89.762MB
+      - 🇬🇧GB-82.38.31.189-0085 | 90.007MB
+      - 🇬🇧GB-82.38.31.190-0068 | 85.015MB
+      - 🇬🇧GB-82.38.31.191-0071 | 88.459MB
+      - 🇬🇧GB-82.38.31.194-0072 | 91.284MB
+      - 🇬🇧GB-82.38.31.199-0172 | 0.29MB
+      - 🇬🇧GB-82.38.31.202-0076 | 91.069MB
+      - 🇬🇧GB-82.38.31.205-0080 | 92.34MB
+      - 🇬🇧GB-82.38.31.208-0075 | 89.972MB
+      - 🇬🇧GB-82.38.31.210-0077 | 90.358MB
+      - 🇬🇧GB-82.38.31.214-0065 | 89.106MB
+      - 🇬🇧GB-82.38.31.217-0082 | 89.832MB
+      - 🇬🇧GB-82.38.31.218-0069 | 83.603MB
+      - 🇬🇧GB-82.38.31.35-0074 | 87.821MB
+      - 🇬🇧GB-82.38.31.61-0250 | 0.0MB
+      - 🇭🇰HK-103.149.182.105-0203 | 0.0MB
+      - 🇭🇰HK-112.213.102.188-0143 | 0.772MB
+      - 🇭🇰HK-18.167.90.167-0205 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0206 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0207 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0208 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0209 | 0.0MB
+      - 🇭🇰HK-18.167.90.167-0210 | 0.0MB
+      - 🇭🇰HK-203.23.128.33-0112 | 32.953MB
+      - 🇭🇰HK-47.243.135.74-5149 | 0.189MB
+      - 🇭🇰HK-47.244.120.197-0192 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-0237 | 0.0MB
+      - 🇭🇰HK-47.244.120.197-5148 | 0.017MB
+      - 🇭🇰HK-47.244.120.197-5150 | 0.013MB
+      - 🇭🇰HK-47.76.254.70-0251 | 0.13MB
+      - 🇮🇳IN-134.209.147.198-0182 | 0.173MB
+      - 🇮🇳IN-209.182.232.30-0126 | 9.81MB
+      - 🇯🇵JP-149.22.87.204-0120 | 20.358MB
+      - 🇯🇵JP-168.138.43.75-0151 | 0.006MB
+      - 🇯🇵JP-168.138.43.75-5157 | 3.546MB
+      - 🇰🇷KR-141.164.45.187-0132 | 0.148MB
+      - 🇰🇷KR-141.164.45.187-0202 | 0.048MB
+      - 🇰🇷KR-152.67.208.31-0129 | 7.315MB
+      - 🇰🇷KR-152.67.218.38-0131 | 3.039MB
+      - 🇰🇷KR-152.67.218.38-0162 | 4.944MB
+      - 🇰🇷KR-203.32.26.24-0402 | 0.031MB
+      - 🇰🇷KR-211.178.105.134-0157 | 0.022MB
+      - 🇰🇷KR-218.237.185.230-0146 | 0.093MB
+      - 🇰🇷KR-218.237.185.230-0180 | 1.255MB
+      - 🇰🇷KR-221.139.79.57-0189 | 0.094MB
+      - 🇲🇾MY-47.250.45.234-0190 | 0.0MB
+      - 🇳🇱NL-109.201.152.181-0081 | 64.52MB
+      - 🇳🇱NL-159.223.236.36-0111 | 37.087MB
+      - 🇳🇱NL-193.29.139.157-0066 | 88.425MB
+      - 🇳🇱NL-193.29.139.179-0087 | 0.18MB
+      - 🇳🇱NL-193.29.139.189-0084 | 92.933MB
+      - 🇳🇱NL-193.29.139.202-0247 | 0.0MB
+      - 🇳🇱NL-193.29.139.206-0093 | 90.854MB
+      - 🇳🇱NL-193.29.139.217-0089 | 86.058MB
+      - 🇳🇱NL-213.109.147.242-0144 | 0.245MB
+      - 🇳🇱NL-51.15.23.166-0088 | 55.157MB
+      - 🇳🇱NL-51.15.23.63-0142 | 1.997MB
+      - 🇳🇱NL-79.127.227.53-0105 | 1.477MB
+      - 🇳🇱NL-92.112.126.90-0236 | 0.0MB
+      - 🇳🇱NL-92.112.126.90-0744 | 0.016MB
+      - 🇷🇺RU-176.32.39.99-0399 | 0.055MB
+      - 🇷🇺RU-195.58.49.9-0401 | 0.045MB
+      - 🇷🇺RU-38.60.223.8-0159 | 0.845MB
+      - 🇷🇺RU-45.139.25.43-0243 | 0.0MB
+      - 🇷🇺RU-45.140.169.216-0397 | 0.058MB
+      - 🇷🇺RU-45.140.169.244-0403 | 0.207MB
+      - 🇸🇬SG-38.89.142.56-0156 | 3.021MB
+      - 🇺🇸US-104.192.226.106-0091 | 56.243MB
+      - 🇺🇸US-104.200.131.245-0226 | 0.0MB
+      - 🇺🇸US-107.172.250.161-0095 | 88.459MB
+      - 🇺🇸US-13.248.169.48-0198 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0214 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0215 | 0.0MB
+      - 🇺🇸US-13.248.169.48-0216 | 0.0MB
+      - 🇺🇸US-138.199.42.163-0201 | 0.0MB
+      - 🇺🇸US-143.110.133.216-1604 | 0.012MB
+      - 🇺🇸US-149.28.255.6-0097 | 55.079MB
+      - 🇺🇸US-156.146.38.167-0086 | 82.618MB
+      - 🇺🇸US-156.146.38.169-0090 | 83.997MB
+      - 🇺🇸US-156.146.38.170-0078 | 88.493MB
+      - 🇺🇸US-167.172.249.115-0149 | 262.469MB
+      - 🇺🇸US-173.234.29.2-0102 | 49.795MB
+      - 🇺🇸US-173.244.56.6-0096 | 41.801MB
+      - 🇺🇸US-173.244.56.9-0094 | 52.386MB
+      - 🇺🇸US-185.124.240.149-0217 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0218 | 0.0MB
+      - 🇺🇸US-185.124.240.159-0219 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0221 | 0.0MB
+      - 🇺🇸US-198.147.22.87-0227 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0222 | 0.0MB
+      - 🇺🇸US-207.244.67.149-0228 | 0.0MB
+      - 🇺🇸US-23.22.52.7-0246 | 0.0MB
+      - 🇺🇸US-23.224.31.210-0229 | 0.0MB
+      - 🇺🇸US-23.224.69.3-0230 | 0.0MB
+      - 🇺🇸US-23.224.8.82-0231 | 0.0MB
+      - 🇺🇸US-23.225.57.203-0233 | 0.0MB
+      - 🇺🇸US-37.19.198.236-0060 | 130.128MB
+      - 🇺🇸US-37.19.198.244-0073 | 265.784MB
+      - 🇺🇸US-38.135.24.131-0140 | 1.302MB
+      - 🇺🇸US-38.68.135.18-0242 | 0.0MB
+      - 🇺🇸US-38.75.136.102-5352 | 0.013MB
+      - 🇺🇸US-45.55.40.127-0059 | 241.647MB
+      - 🇺🇸US-45.58.145.209-0235 | 0.0MB
+      - 🇺🇸US-54.205.8.205-0240 | 0.0MB
+      - 🇺🇸US-71.19.148.74-0179 | 0.056MB
+      - 🇺🇸US-71.19.148.74-0186 | 0.07MB
+      - 🇺🇸US-76.223.54.146-0211 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0212 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0213 | 0.0MB
+      - 🇺🇸US-76.223.54.146-0220 | 0.0MB
+    type: select
+  - name: 🎬国外媒体
+    proxies:
+      - 🔰国外流量
+    type: select
+  - name: 🍎苹果服务
+    proxies:
+      - 🚀直接连接
+      - 🔰国外流量
+    type: select
+  - name: 🚀直接连接
+    proxies:
+      - DIRECT
+    type: select
+rules:
+  - DOMAIN-SUFFIX,smtp,DIRECT
+  - DOMAIN-KEYWORD,aria2,DIRECT
+
+  - DOMAIN-SUFFIX,ampproject.org,🔰国外流量
+  - DOMAIN-SUFFIX,appspot.com,🔰国外流量
+  - DOMAIN-SUFFIX,blogger.com,🔰国外流量
+  - DOMAIN-SUFFIX,getoutline.org,🔰国外流量
+  - DOMAIN-SUFFIX,gvt0.com,🔰国外流量
+  - DOMAIN-SUFFIX,gvt1.com,🔰国外流量
+  - DOMAIN-SUFFIX,gvt3.com,🔰国外流量
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com,🔰国外流量
+  - DOMAIN-KEYWORD,google,🔰国外流量
+  - DOMAIN-KEYWORD,blogspot,🔰国外流量
+  - DOMAIN-SUFFIX,onedrive.live.com,🔰国外流量
+  - DOMAIN-SUFFIX,xboxlive.com,🔰国外流量
+  - DOMAIN-SUFFIX,cdninstagram.com,🔰国外流量
+  - DOMAIN-SUFFIX,fb.com,🔰国外流量
+  - DOMAIN-SUFFIX,fb.me,🔰国外流量
+  - DOMAIN-SUFFIX,fbaddins.com,🔰国外流量
+  - DOMAIN-SUFFIX,fbcdn.net,🔰国外流量
+  - DOMAIN-SUFFIX,fbsbx.com,🔰国外流量
+  - DOMAIN-SUFFIX,fbworkmail.com,🔰国外流量
+  - DOMAIN-SUFFIX,instagram.com,🔰国外流量
+  - DOMAIN-SUFFIX,m.me,🔰国外流量
+  - DOMAIN-SUFFIX,messenger.com,🔰国外流量
+  - DOMAIN-SUFFIX,oculus.com,🔰国外流量
+  - DOMAIN-SUFFIX,oculuscdn.com,🔰国外流量
+  - DOMAIN-SUFFIX,rocksdb.org,🔰国外流量
+  - DOMAIN-SUFFIX,whatsapp.com,🔰国外流量
+  - DOMAIN-SUFFIX,whatsapp.net,🔰国外流量
+  - DOMAIN-KEYWORD,facebook,🔰国外流量
+  - IP-CIDR,3.123.36.126/32,🔰国外流量,no-resolve
+  - IP-CIDR,35.157.215.84/32,🔰国外流量,no-resolve
+  - IP-CIDR,35.157.217.255/32,🔰国外流量,no-resolve
+  - IP-CIDR,52.58.209.134/32,🔰国外流量,no-resolve
+  - IP-CIDR,54.93.124.31/32,🔰国外流量,no-resolve
+  - IP-CIDR,54.162.243.80/32,🔰国外流量,no-resolve
+  - IP-CIDR,54.173.34.141/32,🔰国外流量,no-resolve
+  - IP-CIDR,54.235.23.242/32,🔰国外流量,no-resolve
+  - IP-CIDR,169.45.248.118/32,🔰国外流量,no-resolve
+  - DOMAIN-SUFFIX,pscp.tv,🔰国外流量
+  - DOMAIN-SUFFIX,periscope.tv,🔰国外流量
+  - DOMAIN-SUFFIX,t.co,🔰国外流量
+  - DOMAIN-SUFFIX,twimg.co,🔰国外流量
+  - DOMAIN-SUFFIX,twimg.com,🔰国外流量
+  - DOMAIN-SUFFIX,twitpic.com,🔰国外流量
+  - DOMAIN-SUFFIX,vine.co,🔰国外流量
+  - DOMAIN-KEYWORD,twitter,🔰国外流量
+  - DOMAIN-SUFFIX,t.me,🔰国外流量
+  - DOMAIN-SUFFIX,tdesktop.com,🔰国外流量
+  - DOMAIN-SUFFIX,telegra.ph,🔰国外流量
+  - DOMAIN-SUFFIX,telegram.me,🔰国外流量
+  - DOMAIN-SUFFIX,telegram.org,🔰国外流量
+  - IP-CIDR,91.108.4.0/22,🔰国外流量,no-resolve
+  - IP-CIDR,91.108.8.0/22,🔰国外流量,no-resolve
+  - IP-CIDR,91.108.12.0/22,🔰国外流量,no-resolve
+  - IP-CIDR,91.108.16.0/22,🔰国外流量,no-resolve
+  - IP-CIDR,91.108.56.0/22,🔰国外流量,no-resolve
+  - IP-CIDR,149.154.160.0/20,🔰国外流量,no-resolve
+  - IP-CIDR6,2001:b28:f23d::/48,🔰国外流量,no-resolve
+  - IP-CIDR6,2001:b28:f23f::/48,🔰国外流量,no-resolve
+  - IP-CIDR6,2001:67c:4e8::/48,🔰国外流量,no-resolve
+  - DOMAIN-SUFFIX,line.me,🔰国外流量
+  - DOMAIN-SUFFIX,line-apps.com,🔰国外流量
+  - DOMAIN-SUFFIX,line-scdn.net,🔰国外流量
+  - DOMAIN-SUFFIX,naver.jp,🔰国外流量
+  - IP-CIDR,103.2.30.0/23,🔰国外流量,no-resolve
+  - IP-CIDR,125.209.208.0/20,🔰国外流量,no-resolve
+  - IP-CIDR,147.92.128.0/17,🔰国外流量,no-resolve
+  - IP-CIDR,203.104.144.0/21,🔰国外流量,no-resolve
+  - DOMAIN-SUFFIX,4shared.com,🔰国外流量
+  - DOMAIN-SUFFIX,520cc.cc,🔰国外流量
+  - DOMAIN-SUFFIX,881903.com,🔰国外流量
+  - DOMAIN-SUFFIX,9cache.com,🔰国外流量
+  - DOMAIN-SUFFIX,9gag.com,🔰国外流量
+  - DOMAIN-SUFFIX,abc.com,🔰国外流量
+  - DOMAIN-SUFFIX,abc.net.au,🔰国外流量
+  - DOMAIN-SUFFIX,abebooks.com,🔰国外流量
+  - DOMAIN-SUFFIX,amazon.co.jp,🔰国外流量
+  - DOMAIN-SUFFIX,apigee.com,🔰国外流量
+  - DOMAIN-SUFFIX,apk-dl.com,🔰国外流量
+  - DOMAIN-SUFFIX,apkfind.com,🔰国外流量
+  - DOMAIN-SUFFIX,apkmirror.com,🔰国外流量
+  - DOMAIN-SUFFIX,apkmonk.com,🔰国外流量
+  - DOMAIN-SUFFIX,apkpure.com,🔰国外流量
+  - DOMAIN-SUFFIX,aptoide.com,🔰国外流量
+  - DOMAIN-SUFFIX,archive.is,🔰国外流量
+  - DOMAIN-SUFFIX,archive.org,🔰国外流量
+  - DOMAIN-SUFFIX,arte.tv,🔰国外流量
+  - DOMAIN-SUFFIX,artstation.com,🔰国外流量
+  - DOMAIN-SUFFIX,arukas.io,🔰国外流量
+  - DOMAIN-SUFFIX,ask.com,🔰国外流量
+  - DOMAIN-SUFFIX,avg.com,🔰国外流量
+  - DOMAIN-SUFFIX,avgle.com,🔰国外流量
+  - DOMAIN-SUFFIX,badoo.com,🔰国外流量
+  - DOMAIN-SUFFIX,bandwagonhost.com,🔰国外流量
+  - DOMAIN-SUFFIX,bbc.com,🔰国外流量
+  - DOMAIN-SUFFIX,behance.net,🔰国外流量
+  - DOMAIN-SUFFIX,bibox.com,🔰国外流量
+  - DOMAIN-SUFFIX,biggo.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,binance.com,🔰国外流量
+  - DOMAIN-SUFFIX,bitcointalk.org,🔰国外流量
+  - DOMAIN-SUFFIX,bitfinex.com,🔰国外流量
+  - DOMAIN-SUFFIX,bitmex.com,🔰国外流量
+  - DOMAIN-SUFFIX,bit-z.com,🔰国外流量
+  - DOMAIN-SUFFIX,bloglovin.com,🔰国外流量
+  - DOMAIN-SUFFIX,bloomberg.cn,🔰国外流量
+  - DOMAIN-SUFFIX,bloomberg.com,🔰国外流量
+  - DOMAIN-SUFFIX,blubrry.com,🔰国外流量
+  - DOMAIN-SUFFIX,book.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,booklive.jp,🔰国外流量
+  - DOMAIN-SUFFIX,books.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,boslife.net,🔰国外流量
+  - DOMAIN-SUFFIX,box.com,🔰国外流量
+  - DOMAIN-SUFFIX,businessinsider.com,🔰国外流量
+  - DOMAIN-SUFFIX,bwh1.net,🔰国外流量
+  - DOMAIN-SUFFIX,castbox.fm,🔰国外流量
+  - DOMAIN-SUFFIX,cbc.ca,🔰国外流量
+  - DOMAIN-SUFFIX,cdw.com,🔰国外流量
+  - DOMAIN-SUFFIX,change.org,🔰国外流量
+  - DOMAIN-SUFFIX,channelnewsasia.com,🔰国外流量
+  - DOMAIN-SUFFIX,ck101.com,🔰国外流量
+  - DOMAIN-SUFFIX,clarionproject.org,🔰国外流量
+  - DOMAIN-SUFFIX,clyp.it,🔰国外流量
+  - DOMAIN-SUFFIX,cna.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,comparitech.com,🔰国外流量
+  - DOMAIN-SUFFIX,conoha.jp,🔰国外流量
+  - DOMAIN-SUFFIX,crucial.com,🔰国外流量
+  - DOMAIN-SUFFIX,cts.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,cw.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,cyberctm.com,🔰国外流量
+  - DOMAIN-SUFFIX,dailymotion.com,🔰国外流量
+  - DOMAIN-SUFFIX,dailyview.tw,🔰国外流量
+  - DOMAIN-SUFFIX,daum.net,🔰国外流量
+  - DOMAIN-SUFFIX,daumcdn.net,🔰国外流量
+  - DOMAIN-SUFFIX,dcard.tw,🔰国外流量
+  - DOMAIN-SUFFIX,deepdiscount.com,🔰国外流量
+  - DOMAIN-SUFFIX,depositphotos.com,🔰国外流量
+  - DOMAIN-SUFFIX,deviantart.com,🔰国外流量
+  - DOMAIN-SUFFIX,disconnect.me,🔰国外流量
+  - DOMAIN-SUFFIX,discordapp.com,🔰国外流量
+  - DOMAIN-SUFFIX,discordapp.net,🔰国外流量
+  - DOMAIN-SUFFIX,disqus.com,🔰国外流量
+  - DOMAIN-SUFFIX,dlercloud.com,🔰国外流量
+  - DOMAIN-SUFFIX,dns2go.com,🔰国外流量
+  - DOMAIN-SUFFIX,dowjones.com,🔰国外流量
+  - DOMAIN-SUFFIX,dropbox.com,🔰国外流量
+  - DOMAIN-SUFFIX,dropboxusercontent.com,🔰国外流量
+  - DOMAIN-SUFFIX,duckduckgo.com,🔰国外流量
+  - DOMAIN-SUFFIX,dw.com,🔰国外流量
+  - DOMAIN-SUFFIX,dynu.com,🔰国外流量
+  - DOMAIN-SUFFIX,earthcam.com,🔰国外流量
+  - DOMAIN-SUFFIX,ebookservice.tw,🔰国外流量
+  - DOMAIN-SUFFIX,economist.com,🔰国外流量
+  - DOMAIN-SUFFIX,edgecastcdn.net,🔰国外流量
+  - DOMAIN-SUFFIX,edu,🔰国外流量
+  - DOMAIN-SUFFIX,elpais.com,🔰国外流量
+  - DOMAIN-SUFFIX,enanyang.my,🔰国外流量
+  - DOMAIN-SUFFIX,encyclopedia.com,🔰国外流量
+  - DOMAIN-SUFFIX,esoir.be,🔰国外流量
+  - DOMAIN-SUFFIX,etherscan.io,🔰国外流量
+  - DOMAIN-SUFFIX,euronews.com,🔰国外流量
+  - DOMAIN-SUFFIX,evozi.com,🔰国外流量
+  - DOMAIN-SUFFIX,feedly.com,🔰国外流量
+  - DOMAIN-SUFFIX,firech.at,🔰国外流量
+  - DOMAIN-SUFFIX,flickr.com,🔰国外流量
+  - DOMAIN-SUFFIX,flitto.com,🔰国外流量
+  - DOMAIN-SUFFIX,foreignpolicy.com,🔰国外流量
+  - DOMAIN-SUFFIX,freebrowser.org,🔰国外流量
+  - DOMAIN-SUFFIX,freewechat.com,🔰国外流量
+  - DOMAIN-SUFFIX,freeweibo.com,🔰国外流量
+  - DOMAIN-SUFFIX,friday.tw,🔰国外流量
+  - DOMAIN-SUFFIX,ftchinese.com,🔰国外流量
+  - DOMAIN-SUFFIX,ftimg.net,🔰国外流量
+  - DOMAIN-SUFFIX,gate.io,🔰国外流量
+  - DOMAIN-SUFFIX,getlantern.org,🔰国外流量
+  - DOMAIN-SUFFIX,getsync.com,🔰国外流量
+  - DOMAIN-SUFFIX,globalvoices.org,🔰国外流量
+  - DOMAIN-SUFFIX,goo.ne.jp,🔰国外流量
+  - DOMAIN-SUFFIX,goodreads.com,🔰国外流量
+  - DOMAIN-SUFFIX,gov,🔰国外流量
+  - DOMAIN-SUFFIX,gov.tw,🔰国外流量
+  - DOMAIN-SUFFIX,greatfire.org,🔰国外流量
+  - DOMAIN-SUFFIX,gumroad.com,🔰国外流量
+  - DOMAIN-SUFFIX,hbg.com,🔰国外流量
+  - DOMAIN-SUFFIX,heroku.com,🔰国外流量
+  - DOMAIN-SUFFIX,hightail.com,🔰国外流量
+  - DOMAIN-SUFFIX,hk01.com,🔰国外流量
+  - DOMAIN-SUFFIX,hkbf.org,🔰国外流量
+  - DOMAIN-SUFFIX,hkbookcity.com,🔰国外流量
+  - DOMAIN-SUFFIX,hkej.com,🔰国外流量
+  - DOMAIN-SUFFIX,hket.com,🔰国外流量
+  - DOMAIN-SUFFIX,hkgolden.com,🔰国外流量
+  - DOMAIN-SUFFIX,hootsuite.com,🔰国外流量
+  - DOMAIN-SUFFIX,hudson.org,🔰国外流量
+  - DOMAIN-SUFFIX,hyread.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,ibtimes.com,🔰国外流量
+  - DOMAIN-SUFFIX,i-cable.com,🔰国外流量
+  - DOMAIN-SUFFIX,icij.org,🔰国外流量
+  - DOMAIN-SUFFIX,icoco.com,🔰国外流量
+  - DOMAIN-SUFFIX,imgur.com,🔰国外流量
+  - DOMAIN-SUFFIX,initiummall.com,🔰国外流量
+  - DOMAIN-SUFFIX,insecam.org,🔰国外流量
+  - DOMAIN-SUFFIX,ipfs.io,🔰国外流量
+  - DOMAIN-SUFFIX,issuu.com,🔰国外流量
+  - DOMAIN-SUFFIX,istockphoto.com,🔰国外流量
+  - DOMAIN-SUFFIX,japantimes.co.jp,🔰国外流量
+  - DOMAIN-SUFFIX,jiji.com,🔰国外流量
+  - DOMAIN-SUFFIX,jinx.com,🔰国外流量
+  - DOMAIN-SUFFIX,jkforum.net,🔰国外流量
+  - DOMAIN-SUFFIX,joinmastodon.org,🔰国外流量
+  - DOMAIN-SUFFIX,justmysocks.net,🔰国外流量
+  - DOMAIN-SUFFIX,justpaste.it,🔰国外流量
+  - DOMAIN-SUFFIX,kakao.com,🔰国外流量
+  - DOMAIN-SUFFIX,kakaocorp.com,🔰国外流量
+  - DOMAIN-SUFFIX,kik.com,🔰国外流量
+  - DOMAIN-SUFFIX,kobo.com,🔰国外流量
+  - DOMAIN-SUFFIX,kobobooks.com,🔰国外流量
+  - DOMAIN-SUFFIX,kodingen.com,🔰国外流量
+  - DOMAIN-SUFFIX,lemonde.fr,🔰国外流量
+  - DOMAIN-SUFFIX,lepoint.fr,🔰国外流量
+  - DOMAIN-SUFFIX,lihkg.com,🔰国外流量
+  - DOMAIN-SUFFIX,listennotes.com,🔰国外流量
+  - DOMAIN-SUFFIX,livestream.com,🔰国外流量
+  - DOMAIN-SUFFIX,logmein.com,🔰国外流量
+  - DOMAIN-SUFFIX,mail.ru,🔰国外流量
+  - DOMAIN-SUFFIX,mailchimp.com,🔰国外流量
+  - DOMAIN-SUFFIX,marc.info,🔰国外流量
+  - DOMAIN-SUFFIX,matters.news,🔰国外流量
+  - DOMAIN-SUFFIX,maying.co,🔰国外流量
+  - DOMAIN-SUFFIX,medium.com,🔰国外流量
+  - DOMAIN-SUFFIX,mega.nz,🔰国外流量
+  - DOMAIN-SUFFIX,mil,🔰国外流量
+  - DOMAIN-SUFFIX,mingpao.com,🔰国外流量
+  - DOMAIN-SUFFIX,mobile01.com,🔰国外流量
+  - DOMAIN-SUFFIX,myspace.com,🔰国外流量
+  - DOMAIN-SUFFIX,myspacecdn.com,🔰国外流量
+  - DOMAIN-SUFFIX,nanyang.com,🔰国外流量
+  - DOMAIN-SUFFIX,naver.com,🔰国外流量
+  - DOMAIN-SUFFIX,neowin.net,🔰国外流量
+  - DOMAIN-SUFFIX,newstapa.org,🔰国外流量
+  - DOMAIN-SUFFIX,nexitally.com,🔰国外流量
+  - DOMAIN-SUFFIX,nhk.or.jp,🔰国外流量
+  - DOMAIN-SUFFIX,nicovideo.jp,🔰国外流量
+  - DOMAIN-SUFFIX,nii.ac.jp,🔰国外流量
+  - DOMAIN-SUFFIX,nikkei.com,🔰国外流量
+  - DOMAIN-SUFFIX,nofile.io,🔰国外流量
+  - DOMAIN-SUFFIX,now.com,🔰国外流量
+  - DOMAIN-SUFFIX,nrk.no,🔰国外流量
+  - DOMAIN-SUFFIX,nyt.com,🔰国外流量
+  - DOMAIN-SUFFIX,nytchina.com,🔰国外流量
+  - DOMAIN-SUFFIX,nytcn.me,🔰国外流量
+  - DOMAIN-SUFFIX,nytco.com,🔰国外流量
+  - DOMAIN-SUFFIX,nytimes.com,🔰国外流量
+  - DOMAIN-SUFFIX,nytimg.com,🔰国外流量
+  - DOMAIN-SUFFIX,nytlog.com,🔰国外流量
+  - DOMAIN-SUFFIX,nytstyle.com,🔰国外流量
+  - DOMAIN-SUFFIX,ok.ru,🔰国外流量
+  - DOMAIN-SUFFIX,okex.com,🔰国外流量
+  - DOMAIN-SUFFIX,on.cc,🔰国外流量
+  - DOMAIN-SUFFIX,orientaldaily.com.my,🔰国外流量
+  - DOMAIN-SUFFIX,overcast.fm,🔰国外流量
+  - DOMAIN-SUFFIX,paltalk.com,🔰国外流量
+  - DOMAIN-SUFFIX,pao-pao.net,🔰国外流量
+  - DOMAIN-SUFFIX,parsevideo.com,🔰国外流量
+  - DOMAIN-SUFFIX,pbxes.com,🔰国外流量
+  - DOMAIN-SUFFIX,pcdvd.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,pchome.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,pcloud.com,🔰国外流量
+  - DOMAIN-SUFFIX,picacomic.com,🔰国外流量
+  - DOMAIN-SUFFIX,pinimg.com,🔰国外流量
+  - DOMAIN-SUFFIX,pixiv.net,🔰国外流量
+  - DOMAIN-SUFFIX,player.fm,🔰国外流量
+  - DOMAIN-SUFFIX,plurk.com,🔰国外流量
+  - DOMAIN-SUFFIX,po18.tw,🔰国外流量
+  - DOMAIN-SUFFIX,potato.im,🔰国外流量
+  - DOMAIN-SUFFIX,potatso.com,🔰国外流量
+  - DOMAIN-SUFFIX,prism-break.org,🔰国外流量
+  - DOMAIN-SUFFIX,proxifier.com,🔰国外流量
+  - DOMAIN-SUFFIX,pt.im,🔰国外流量
+  - DOMAIN-SUFFIX,pts.org.tw,🔰国外流量
+  - DOMAIN-SUFFIX,pubu.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,pubu.tw,🔰国外流量
+  - DOMAIN-SUFFIX,pureapk.com,🔰国外流量
+  - DOMAIN-SUFFIX,quora.com,🔰国外流量
+  - DOMAIN-SUFFIX,quoracdn.net,🔰国外流量
+  - DOMAIN-SUFFIX,rakuten.co.jp,🔰国外流量
+  - DOMAIN-SUFFIX,readingtimes.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,readmoo.com,🔰国外流量
+  - DOMAIN-SUFFIX,redbubble.com,🔰国外流量
+  - DOMAIN-SUFFIX,reddit.com,🔰国外流量
+  - DOMAIN-SUFFIX,redditmedia.com,🔰国外流量
+  - DOMAIN-SUFFIX,resilio.com,🔰国外流量
+  - DOMAIN-SUFFIX,reuters.com,🔰国外流量
+  - DOMAIN-SUFFIX,reutersmedia.net,🔰国外流量
+  - DOMAIN-SUFFIX,rfi.fr,🔰国外流量
+  - DOMAIN-SUFFIX,rixcloud.com,🔰国外流量
+  - DOMAIN-SUFFIX,roadshow.hk,🔰国外流量
+  - DOMAIN-SUFFIX,scmp.com,🔰国外流量
+  - DOMAIN-SUFFIX,scribd.com,🔰国外流量
+  - DOMAIN-SUFFIX,seatguru.com,🔰国外流量
+  - DOMAIN-SUFFIX,shadowsocks.org,🔰国外流量
+  - DOMAIN-SUFFIX,shopee.tw,🔰国外流量
+  - DOMAIN-SUFFIX,slideshare.net,🔰国外流量
+  - DOMAIN-SUFFIX,softfamous.com,🔰国外流量
+  - DOMAIN-SUFFIX,soundcloud.com,🔰国外流量
+  - DOMAIN-SUFFIX,ssrcloud.org,🔰国外流量
+  - DOMAIN-SUFFIX,startpage.com,🔰国外流量
+  - DOMAIN-SUFFIX,steamcommunity.com,🔰国外流量
+  - DOMAIN-SUFFIX,steemit.com,🔰国外流量
+  - DOMAIN-SUFFIX,steemitwallet.com,🔰国外流量
+  - DOMAIN-SUFFIX,t66y.com,🔰国外流量
+  - DOMAIN-SUFFIX,tapatalk.com,🔰国外流量
+  - DOMAIN-SUFFIX,teco-hk.org,🔰国外流量
+  - DOMAIN-SUFFIX,teco-mo.org,🔰国外流量
+  - DOMAIN-SUFFIX,teddysun.com,🔰国外流量
+  - DOMAIN-SUFFIX,textnow.me,🔰国外流量
+  - DOMAIN-SUFFIX,theguardian.com,🔰国外流量
+  - DOMAIN-SUFFIX,theinitium.com,🔰国外流量
+  - DOMAIN-SUFFIX,thetvdb.com,🔰国外流量
+  - DOMAIN-SUFFIX,tineye.com,🔰国外流量
+  - DOMAIN-SUFFIX,torproject.org,🔰国外流量
+  - DOMAIN-SUFFIX,tumblr.com,🔰国外流量
+  - DOMAIN-SUFFIX,turbobit.net,🔰国外流量
+  - DOMAIN-SUFFIX,tutanota.com,🔰国外流量
+  - DOMAIN-SUFFIX,tvboxnow.com,🔰国外流量
+  - DOMAIN-SUFFIX,udn.com,🔰国外流量
+  - DOMAIN-SUFFIX,unseen.is,🔰国外流量
+  - DOMAIN-SUFFIX,upmedia.mg,🔰国外流量
+  - DOMAIN-SUFFIX,uptodown.com,🔰国外流量
+  - DOMAIN-SUFFIX,urbandictionary.com,🔰国外流量
+  - DOMAIN-SUFFIX,ustream.tv,🔰国外流量
+  - DOMAIN-SUFFIX,uwants.com,🔰国外流量
+  - DOMAIN-SUFFIX,v2ray.com,🔰国外流量
+  - DOMAIN-SUFFIX,viber.com,🔰国外流量
+  - DOMAIN-SUFFIX,videopress.com,🔰国外流量
+  - DOMAIN-SUFFIX,vimeo.com,🔰国外流量
+  - DOMAIN-SUFFIX,voachinese.com,🔰国外流量
+  - DOMAIN-SUFFIX,voanews.com,🔰国外流量
+  - DOMAIN-SUFFIX,voxer.com,🔰国外流量
+  - DOMAIN-SUFFIX,vzw.com,🔰国外流量
+  - DOMAIN-SUFFIX,w3schools.com,🔰国外流量
+  - DOMAIN-SUFFIX,washingtonpost.com,🔰国外流量
+  - DOMAIN-SUFFIX,wattpad.com,🔰国外流量
+  - DOMAIN-SUFFIX,whoer.net,🔰国外流量
+  - DOMAIN-SUFFIX,wikimapia.org,🔰国外流量
+  - DOMAIN-SUFFIX,wikipedia.org,🔰国外流量
+  - DOMAIN-SUFFIX,wikiquote.org,🔰国外流量
+  - DOMAIN-SUFFIX,wikiwand.com,🔰国外流量
+  - DOMAIN-SUFFIX,winudf.com,🔰国外流量
+  - DOMAIN-SUFFIX,wire.com,🔰国外流量
+  - DOMAIN-SUFFIX,wordpress.com,🔰国外流量
+  - DOMAIN-SUFFIX,workflow.is,🔰国外流量
+  - DOMAIN-SUFFIX,worldcat.org,🔰国外流量
+  - DOMAIN-SUFFIX,wsj.com,🔰国外流量
+  - DOMAIN-SUFFIX,wsj.net,🔰国外流量
+  - DOMAIN-SUFFIX,xhamster.com,🔰国外流量
+  - DOMAIN-SUFFIX,xn--90wwvt03e.com,🔰国外流量
+  - DOMAIN-SUFFIX,xn--i2ru8q2qg.com,🔰国外流量
+  - DOMAIN-SUFFIX,xnxx.com,🔰国外流量
+  - DOMAIN-SUFFIX,xvideos.com,🔰国外流量
+  - DOMAIN-SUFFIX,yahoo.com,🔰国外流量
+  - DOMAIN-SUFFIX,yandex.ru,🔰国外流量
+  - DOMAIN-SUFFIX,ycombinator.com,🔰国外流量
+  - DOMAIN-SUFFIX,yesasia.com,🔰国外流量
+  - DOMAIN-SUFFIX,yes-news.com,🔰国外流量
+  - DOMAIN-SUFFIX,yomiuri.co.jp,🔰国外流量
+  - DOMAIN-SUFFIX,you-get.org,🔰国外流量
+  - DOMAIN-SUFFIX,zaobao.com,🔰国外流量
+  - DOMAIN-SUFFIX,zb.com,🔰国外流量
+  - DOMAIN-SUFFIX,zello.com,🔰国外流量
+  - DOMAIN-SUFFIX,zeronet.io,🔰国外流量
+  - DOMAIN-SUFFIX,zoom.us,🔰国外流量
+  - DOMAIN-KEYWORD,github,🔰国外流量
+  - DOMAIN-KEYWORD,jav,🔰国外流量
+  - DOMAIN-KEYWORD,pinterest,🔰国外流量
+  - DOMAIN-KEYWORD,porn,🔰国外流量
+  - DOMAIN-KEYWORD,wikileaks,🔰国外流量
+  - DOMAIN-SUFFIX,apartmentratings.com,🔰国外流量
+  - DOMAIN-SUFFIX,apartments.com,🔰国外流量
+  - DOMAIN-SUFFIX,bankmobilevibe.com,🔰国外流量
+  - DOMAIN-SUFFIX,bing.com,🔰国外流量
+  - DOMAIN-SUFFIX,booktopia.com.au,🔰国外流量
+  - DOMAIN-SUFFIX,cccat.io,🔰国外流量
+  - DOMAIN-SUFFIX,centauro.com.br,🔰国外流量
+  - DOMAIN-SUFFIX,clearsurance.com,🔰国外流量
+  - DOMAIN-SUFFIX,costco.com,🔰国外流量
+  - DOMAIN-SUFFIX,crackle.com,🔰国外流量
+  - DOMAIN-SUFFIX,depositphotos.cn,🔰国外流量
+  - DOMAIN-SUFFIX,dish.com,🔰国外流量
+  - DOMAIN-SUFFIX,dmm.co.jp,🔰国外流量
+  - DOMAIN-SUFFIX,dmm.com,🔰国外流量
+  - DOMAIN-SUFFIX,dnvod.tv,🔰国外流量
+  - DOMAIN-SUFFIX,esurance.com,🔰国外流量
+  - DOMAIN-SUFFIX,extmatrix.com,🔰国外流量
+  - DOMAIN-SUFFIX,fastpic.ru,🔰国外流量
+  - DOMAIN-SUFFIX,flipboard.com,🔰国外流量
+  - DOMAIN-SUFFIX,fnac.be,🔰国外流量
+  - DOMAIN-SUFFIX,fnac.com,🔰国外流量
+  - DOMAIN-SUFFIX,funkyimg.com,🔰国外流量
+  - DOMAIN-SUFFIX,fxnetworks.com,🔰国外流量
+  - DOMAIN-SUFFIX,gettyimages.com,🔰国外流量
+  - DOMAIN-SUFFIX,go.com,🔰国外流量
+  - DOMAIN-SUFFIX,here.com,🔰国外流量
+  - DOMAIN-SUFFIX,jcpenney.com,🔰国外流量
+  - DOMAIN-SUFFIX,jiehua.tv,🔰国外流量
+  - DOMAIN-SUFFIX,mailfence.com,🔰国外流量
+  - DOMAIN-SUFFIX,nationwide.com,🔰国外流量
+  - DOMAIN-SUFFIX,nbc.com,🔰国外流量
+  - DOMAIN-SUFFIX,nexon.com,🔰国外流量
+  - DOMAIN-SUFFIX,nordstrom.com,🔰国外流量
+  - DOMAIN-SUFFIX,nordstromimage.com,🔰国外流量
+  - DOMAIN-SUFFIX,nordstromrack.com,🔰国外流量
+  - DOMAIN-SUFFIX,superpages.com,🔰国外流量
+  - DOMAIN-SUFFIX,target.com,🔰国外流量
+  - DOMAIN-SUFFIX,thinkgeek.com,🔰国外流量
+  - DOMAIN-SUFFIX,tracfone.com,🔰国外流量
+  - DOMAIN-SUFFIX,unity3d.com,🔰国外流量
+  - DOMAIN-SUFFIX,uploader.jp,🔰国外流量
+  - DOMAIN-SUFFIX,vevo.com,🔰国外流量
+  - DOMAIN-SUFFIX,viu.tv,🔰国外流量
+  - DOMAIN-SUFFIX,vk.com,🔰国外流量
+  - DOMAIN-SUFFIX,vsco.co,🔰国外流量
+  - DOMAIN-SUFFIX,xfinity.com,🔰国外流量
+  - DOMAIN-SUFFIX,zattoo.com,🔰国外流量
+  - DOMAIN,testflight.apple.com,🔰国外流量
+  - DOMAIN-SUFFIX,appsto.re,🔰国外流量
+  - DOMAIN,books.itunes.apple.com,🔰国外流量
+  - DOMAIN,hls.itunes.apple.com,🔰国外流量
+  - DOMAIN,apps.apple.com,🔰国外流量
+  - DOMAIN,itunes.apple.com,🔰国外流量
+  - DOMAIN,api-glb-sea.smoot.apple.com,🔰国外流量
+  - DOMAIN,lookup-api.apple.com,🔰国外流量
+  - DOMAIN-SUFFIX,abc.xyz,🔰国外流量
+  - DOMAIN-SUFFIX,android.com,🔰国外流量
+  - DOMAIN-SUFFIX,androidify.com,🔰国外流量
+  - DOMAIN-SUFFIX,dialogflow.com,🔰国外流量
+  - DOMAIN-SUFFIX,autodraw.com,🔰国外流量
+  - DOMAIN-SUFFIX,capitalg.com,🔰国外流量
+  - DOMAIN-SUFFIX,certificate-transparency.org,🔰国外流量
+  - DOMAIN-SUFFIX,chrome.com,🔰国外流量
+  - DOMAIN-SUFFIX,chromeexperiments.com,🔰国外流量
+  - DOMAIN-SUFFIX,chromestatus.com,🔰国外流量
+  - DOMAIN-SUFFIX,chromium.org,🔰国外流量
+  - DOMAIN-SUFFIX,creativelab5.com,🔰国外流量
+  - DOMAIN-SUFFIX,debug.com,🔰国外流量
+  - DOMAIN-SUFFIX,deepmind.com,🔰国外流量
+  - DOMAIN-SUFFIX,firebaseio.com,🔰国外流量
+  - DOMAIN-SUFFIX,getmdl.io,🔰国外流量
+  - DOMAIN-SUFFIX,ggpht.com,🔰国外流量
+  - DOMAIN-SUFFIX,gmail.com,🔰国外流量
+  - DOMAIN-SUFFIX,gmodules.com,🔰国外流量
+  - DOMAIN-SUFFIX,godoc.org,🔰国外流量
+  - DOMAIN-SUFFIX,golang.org,🔰国外流量
+  - DOMAIN-SUFFIX,gstatic.com,🔰国外流量
+  - DOMAIN-SUFFIX,gv.com,🔰国外流量
+  - DOMAIN-SUFFIX,gwtproject.org,🔰国外流量
+  - DOMAIN-SUFFIX,itasoftware.com,🔰国外流量
+  - DOMAIN-SUFFIX,madewithcode.com,🔰国外流量
+  - DOMAIN-SUFFIX,material.io,🔰国外流量
+  - DOMAIN-SUFFIX,polymer-project.org,🔰国外流量
+  - DOMAIN-SUFFIX,admin.recaptcha.net,🔰国外流量
+  - DOMAIN-SUFFIX,recaptcha.net,🔰国外流量
+  - DOMAIN-SUFFIX,shattered.io,🔰国外流量
+  - DOMAIN-SUFFIX,synergyse.com,🔰国外流量
+  - DOMAIN-SUFFIX,tensorflow.org,🔰国外流量
+  - DOMAIN-SUFFIX,tfhub.dev,🔰国外流量
+  - DOMAIN-SUFFIX,tiltbrush.com,🔰国外流量
+  - DOMAIN-SUFFIX,waveprotocol.org,🔰国外流量
+  - DOMAIN-SUFFIX,waymo.com,🔰国外流量
+  - DOMAIN-SUFFIX,webmproject.org,🔰国外流量
+  - DOMAIN-SUFFIX,webrtc.org,🔰国外流量
+  - DOMAIN-SUFFIX,whatbrowser.org,🔰国外流量
+  - DOMAIN-SUFFIX,widevine.com,🔰国外流量
+  - DOMAIN-SUFFIX,x.company,🔰国外流量
+  - DOMAIN-SUFFIX,youtu.be,🔰国外流量
+  - DOMAIN-SUFFIX,yt.be,🔰国外流量
+  - DOMAIN-SUFFIX,ytimg.com,🔰国外流量
+  - DOMAIN-SUFFIX,1drv.com,🔰国外流量
+  - DOMAIN-SUFFIX,1drv.ms,🔰国外流量
+  - DOMAIN-SUFFIX,blob.core.windows.net,🔰国外流量
+  - DOMAIN-SUFFIX,livefilestore.com,🔰国外流量
+  - DOMAIN-SUFFIX,onedrive.com,🔰国外流量
+  - DOMAIN-SUFFIX,storage.live.com,🔰国外流量
+  - DOMAIN-SUFFIX,storage.msn.com,🔰国外流量
+  - DOMAIN,oneclient.sfx.ms,🔰国外流量
+  - DOMAIN-SUFFIX,0rz.tw,🔰国外流量
+  - DOMAIN-SUFFIX,4bluestones.biz,🔰国外流量
+  - DOMAIN-SUFFIX,9bis.net,🔰国外流量
+  - DOMAIN-SUFFIX,allconnected.co,🔰国外流量
+  - DOMAIN-SUFFIX,aol.com,🔰国外流量
+  - DOMAIN-SUFFIX,bcc.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,bit.ly,🔰国外流量
+  - DOMAIN-SUFFIX,bitshare.com,🔰国外流量
+  - DOMAIN-SUFFIX,blog.jp,🔰国外流量
+  - DOMAIN-SUFFIX,blogimg.jp,🔰国外流量
+  - DOMAIN-SUFFIX,blogtd.org,🔰国外流量
+  - DOMAIN-SUFFIX,broadcast.co.nz,🔰国外流量
+  - DOMAIN-SUFFIX,camfrog.com,🔰国外流量
+  - DOMAIN-SUFFIX,cfos.de,🔰国外流量
+  - DOMAIN-SUFFIX,citypopulation.de,🔰国外流量
+  - DOMAIN-SUFFIX,cloudfront.net,🔰国外流量
+  - DOMAIN-SUFFIX,ctitv.com.tw,🔰国外流量
+  - DOMAIN-SUFFIX,cuhk.edu.hk,🔰国外流量
+  - DOMAIN-SUFFIX,cusu.hk,🔰国外流量
+  - DOMAIN-SUFFIX,discord.gg,🔰国外流量
+  - DOMAIN-SUFFIX,discuss.com.hk,🔰国外流量
+  - DOMAIN-SUFFIX,dropboxapi.com,🔰国外流量
+  - DOMAIN-SUFFIX,duolingo.cn,🔰国外流量
+  - DOMAIN-SUFFIX,edditstatic.com,🔰国外流量
+  - DOMAIN-SUFFIX,flickriver.com,🔰国外流量
+  - DOMAIN-SUFFIX,focustaiwan.tw,🔰国外流量
+  - DOMAIN-SUFFIX,free.fr,🔰国外流量
+  - DOMAIN-SUFFIX,gigacircle.com,🔰国外流量
+  - DOMAIN-SUFFIX,hk-pub.com,🔰国外流量
+  - DOMAIN-SUFFIX,hosting.co.uk,🔰国外流量
+  - DOMAIN-SUFFIX,hwcdn.net,🔰国外流量
+  - DOMAIN-SUFFIX,ifixit.com,🔰国外流量
+  - DOMAIN-SUFFIX,iphone4hongkong.com,🔰国外流量
+  - DOMAIN-SUFFIX,iphonetaiwan.org,🔰国外流量
+  - DOMAIN-SUFFIX,iptvbin.com,🔰国外流量
+  - DOMAIN-SUFFIX,linksalpha.com,🔰国外流量
+  - DOMAIN-SUFFIX,manyvids.com,🔰国外流量
+  - DOMAIN-SUFFIX,myactimes.com,🔰国外流量
+  - DOMAIN-SUFFIX,newsblur.com,🔰国外流量
+  - DOMAIN-SUFFIX,now.im,🔰国外流量
+  - DOMAIN-SUFFIX,nowe.com,🔰国外流量
+  - DOMAIN-SUFFIX,redditlist.com,🔰国外流量
+  - DOMAIN-SUFFIX,s3.amazonaws.com,🔰国外流量
+  - DOMAIN-SUFFIX,signal.org,🔰国外流量
+  - DOMAIN-SUFFIX,smartmailcloud.com,🔰国外流量
+  - DOMAIN-SUFFIX,sparknotes.com,🔰国外流量
+  - DOMAIN-SUFFIX,streetvoice.com,🔰国外流量
+  - DOMAIN-SUFFIX,supertop.co,🔰国外流量
+  - DOMAIN-SUFFIX,tv.com,🔰国外流量
+  - DOMAIN-SUFFIX,typepad.com,🔰国外流量
+  - DOMAIN-SUFFIX,udnbkk.com,🔰国外流量
+  - DOMAIN-SUFFIX,urbanairship.com,🔰国外流量
+  - DOMAIN-SUFFIX,whispersystems.org,🔰国外流量
+  - DOMAIN-SUFFIX,wikia.com,🔰国外流量
+  - DOMAIN-SUFFIX,wn.com,🔰国外流量
+  - DOMAIN-SUFFIX,wolframalpha.com,🔰国外流量
+  - DOMAIN-SUFFIX,x-art.com,🔰国外流量
+  - DOMAIN-SUFFIX,yimg.com,🔰国外流量
+  - DOMAIN,api.steampowered.com,🔰国外流量
+  - DOMAIN,store.steampowered.com,🔰国外流量
+
+  - DOMAIN-SUFFIX,aaplimg.com,🍎苹果服务
+  - DOMAIN-SUFFIX,apple.co,🍎苹果服务
+  - DOMAIN-SUFFIX,apple.com,🍎苹果服务
+  - DOMAIN-SUFFIX,apple-cloudkit.com,🍎苹果服务
+  - DOMAIN-SUFFIX,appstore.com,🍎苹果服务
+  - DOMAIN-SUFFIX,cdn-apple.com,🍎苹果服务
+  - DOMAIN-SUFFIX,crashlytics.com,🍎苹果服务
+  - DOMAIN-SUFFIX,icloud.com,🍎苹果服务
+  - DOMAIN-SUFFIX,icloud-content.com,🍎苹果服务
+  - DOMAIN-SUFFIX,me.com,🍎苹果服务
+  - DOMAIN-SUFFIX,mzstatic.com,🍎苹果服务
+  - DOMAIN,www-cdn.icloud.com.akadns.net,🍎苹果服务
+
+  - DOMAIN-SUFFIX,t.me,✈️Telegram
+  - DOMAIN-SUFFIX,tdesktop.com,✈️Telegram
+  - DOMAIN-SUFFIX,telegra.ph,✈️Telegram
+  - DOMAIN-SUFFIX,telegram.me,✈️Telegram
+  - DOMAIN-SUFFIX,telegram.org,✈️Telegram
+  - IP-CIDR,91.108.4.0/22,✈️Telegram,no-resolve
+  - IP-CIDR,91.108.8.0/22,✈️Telegram,no-resolve
+  - IP-CIDR,91.108.12.0/22,✈️Telegram,no-resolve
+  - IP-CIDR,91.108.16.0/22,✈️Telegram,no-resolve
+  - IP-CIDR,91.108.56.0/22,✈️Telegram,no-resolve
+  - IP-CIDR,149.154.160.0/20,✈️Telegram,no-resolve
+  - IP-CIDR6,2001:b28:f23d::/48,✈️Telegram,no-resolve
+  - IP-CIDR6,2001:b28:f23f::/48,✈️Telegram,no-resolve
+  - IP-CIDR6,2001:67c:4e8::/48,✈️Telegram,no-resolve
+
+  - DOMAIN-SUFFIX,googlevideo.com,🎬Youtube
+  - DOMAIN-SUFFIX,youtube.com,🎬Youtube
+  - DOMAIN,youtubei.googleapis.com,🎬Youtube
+
+  - DOMAIN-SUFFIX,netflix.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflix.net,🎬Netflix
+  - DOMAIN-SUFFIX,nflxext.com,🎬Netflix
+  - DOMAIN-SUFFIX,nflximg.com,🎬Netflix
+  - DOMAIN-SUFFIX,nflximg.net,🎬Netflix
+  - DOMAIN-SUFFIX,nflxso.net,🎬Netflix
+  - DOMAIN-SUFFIX,nflxvideo.net,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest0.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest1.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest2.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest3.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest4.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest5.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest6.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest7.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest8.com,🎬Netflix
+  - DOMAIN-SUFFIX,netflixdnstest9.com,🎬Netflix
+  - IP-CIDR,23.246.0.0/18,🎬Netflix,no-resolve
+  - IP-CIDR,37.77.184.0/21,🎬Netflix,no-resolve
+  - IP-CIDR,45.57.0.0/17,🎬Netflix,no-resolve
+  - IP-CIDR,64.120.128.0/17,🎬Netflix,no-resolve
+  - IP-CIDR,66.197.128.0/17,🎬Netflix,no-resolve
+  - IP-CIDR,108.175.32.0/20,🎬Netflix,no-resolve
+  - IP-CIDR,192.173.64.0/18,🎬Netflix,no-resolve
+  - IP-CIDR,198.38.96.0/19,🎬Netflix,no-resolve
+  - IP-CIDR,198.45.48.0/20,🎬Netflix,no-resolve
+
+  - DOMAIN-SUFFIX,deezer.com,🎬国外媒体
+  - DOMAIN-SUFFIX,dzcdn.net,🎬国外媒体
+  - DOMAIN-SUFFIX,kkbox.com,🎬国外媒体
+  - DOMAIN-SUFFIX,kkbox.com.tw,🎬国外媒体
+  - DOMAIN-SUFFIX,kfs.io,🎬国外媒体
+  - DOMAIN-SUFFIX,joox.com,🎬国外媒体
+  - DOMAIN-SUFFIX,pandora.com,🎬国外媒体
+  - DOMAIN-SUFFIX,p-cdn.us,🎬国外媒体
+  - DOMAIN-SUFFIX,sndcdn.com,🎬国外媒体
+  - DOMAIN-SUFFIX,soundcloud.com,🎬国外媒体
+  - DOMAIN-SUFFIX,pscdn.co,🎬国外媒体
+  - DOMAIN-SUFFIX,scdn.co,🎬国外媒体
+  - DOMAIN-SUFFIX,spotify.com,🎬国外媒体
+  - DOMAIN-SUFFIX,spoti.fi,🎬国外媒体
+  - DOMAIN-KEYWORD,spotify.com,🎬国外媒体
+  - DOMAIN-KEYWORD,-spotify-com,🎬国外媒体
+  - DOMAIN-SUFFIX,tidal.com,🎬国外媒体
+  - DOMAIN-SUFFIX,c4assets.com,🎬国外媒体
+  - DOMAIN-SUFFIX,channel4.com,🎬国外媒体
+  - DOMAIN-SUFFIX,abema.io,🎬国外媒体
+  - DOMAIN-SUFFIX,ameba.jp,🎬国外媒体
+  - DOMAIN-SUFFIX,abema.tv,🎬国外媒体
+  - DOMAIN-SUFFIX,hayabusa.io,🎬国外媒体
+  - DOMAIN,abematv.akamaized.net,🎬国外媒体
+  - DOMAIN,ds-linear-abematv.akamaized.net,🎬国外媒体
+  - DOMAIN,ds-vod-abematv.akamaized.net,🎬国外媒体
+  - DOMAIN,linear-abematv.akamaized.net,🎬国外媒体
+  - DOMAIN-SUFFIX,aiv-cdn.net,🎬国外媒体
+  - DOMAIN-SUFFIX,aiv-delivery.net,🎬国外媒体
+  - DOMAIN-SUFFIX,amazonvideo.com,🎬国外媒体
+  - DOMAIN-SUFFIX,primevideo.com,🎬国外媒体
+  - DOMAIN,avodmp4s3ww-a.akamaihd.net,🎬国外媒体
+  - DOMAIN,d25xi40x97liuc.cloudfront.net,🎬国外媒体
+  - DOMAIN,dmqdd6hw24ucf.cloudfront.net,🎬国外媒体
+  - DOMAIN,d22qjgkvxw22r6.cloudfront.net,🎬国外媒体
+  - DOMAIN,d1v5ir2lpwr8os.cloudfront.net,🎬国外媒体
+  - DOMAIN-KEYWORD,avoddashs,🎬国外媒体
+  - DOMAIN-SUFFIX,bahamut.com.tw,🎬国外媒体
+  - DOMAIN-SUFFIX,gamer.com.tw,🎬国外媒体
+  - DOMAIN,gamer-cds.cdn.hinet.net,🎬国外媒体
+  - DOMAIN,gamer2-cds.cdn.hinet.net,🎬国外媒体
+  - DOMAIN-SUFFIX,bbc.co.uk,🎬国外媒体
+  - DOMAIN-SUFFIX,bbci.co.uk,🎬国外媒体
+  - DOMAIN-KEYWORD,bbcfmt,🎬国外媒体
+  - DOMAIN-KEYWORD,uk-live,🎬国外媒体
+  - DOMAIN-SUFFIX,dazn.com,🎬国外媒体
+  - DOMAIN-SUFFIX,dazn-api.com,🎬国外媒体
+  - DOMAIN,d151l6v8er5bdm.cloudfront.net,🎬国外媒体
+  - DOMAIN-KEYWORD,voddazn,🎬国外媒体
+  - DOMAIN-SUFFIX,bamgrid.com,🎬国外媒体
+  - DOMAIN-SUFFIX,disney-plus.net,🎬国外媒体
+  - DOMAIN-SUFFIX,disneyplus.com,🎬国外媒体
+  - DOMAIN-SUFFIX,dssott.com,🎬国外媒体
+  - DOMAIN,cdn.registerdisney.go.com,🎬国外媒体
+  - DOMAIN-SUFFIX,encoretvb.com,🎬国外媒体
+  - DOMAIN,edge.api.brightcove.com,🎬国外媒体
+  - DOMAIN,bcbolt446c5271-a.akamaihd.net,🎬国外媒体
+  - DOMAIN-SUFFIX,fox.com,🎬国外媒体
+  - DOMAIN-SUFFIX,foxdcg.com,🎬国外媒体
+  - DOMAIN-SUFFIX,theplatform.com,🎬国外媒体
+  - DOMAIN-SUFFIX,uplynk.com,🎬国外媒体
+  - DOMAIN-SUFFIX,hbo.com,🎬国外媒体
+  - DOMAIN-SUFFIX,hbogo.com,🎬国外媒体
+  - DOMAIN-SUFFIX,hbonow.com,🎬国外媒体
+  - DOMAIN-SUFFIX,hbogoasia.com,🎬国外媒体
+  - DOMAIN-SUFFIX,hbogoasia.hk,🎬国外媒体
+  - DOMAIN,bcbolthboa-a.akamaihd.net,🎬国外媒体
+  - DOMAIN,players.brightcove.net,🎬国外媒体
+  - DOMAIN,s3-ap-southeast-1.amazonaws.com,🎬国外媒体
+  - DOMAIN,dai3fd1oh325y.cloudfront.net,🎬国外媒体
+  - DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,🎬国外媒体
+  - DOMAIN,hboasia1-i.akamaihd.net,🎬国外媒体
+  - DOMAIN,hboasia2-i.akamaihd.net,🎬国外媒体
+  - DOMAIN,hboasia3-i.akamaihd.net,🎬国外媒体
+  - DOMAIN,hboasia4-i.akamaihd.net,🎬国外媒体
+  - DOMAIN,hboasia5-i.akamaihd.net,🎬国外媒体
+  - DOMAIN,cf-images.ap-southeast-1.prod.boltdns.net,🎬国外媒体
+  - DOMAIN-SUFFIX,5itv.tv,🎬国外媒体
+  - DOMAIN-SUFFIX,ocnttv.com,🎬国外媒体
+  - DOMAIN-SUFFIX,hulu.com,🎬国外媒体
+  - DOMAIN-SUFFIX,huluim.com,🎬国外媒体
+  - DOMAIN-SUFFIX,hulustream.com,🎬国外媒体
+  - DOMAIN-SUFFIX,happyon.jp,🎬国外媒体
+  - DOMAIN-SUFFIX,hulu.jp,🎬国外媒体
+  - DOMAIN-SUFFIX,itv.com,🎬国外媒体
+  - DOMAIN-SUFFIX,itvstatic.com,🎬国外媒体
+  - DOMAIN,itvpnpmobile-a.akamaihd.net,🎬国外媒体
+  - DOMAIN-SUFFIX,kktv.com.tw,🎬国外媒体
+  - DOMAIN-SUFFIX,kktv.me,🎬国外媒体
+  - DOMAIN,kktv-theater.kk.stream,🎬国外媒体
+  - DOMAIN-SUFFIX,linetv.tw,🎬国外媒体
+  - DOMAIN,d3c7rimkq79yfu.cloudfront.net,🎬国外媒体
+  - DOMAIN-SUFFIX,litv.tv,🎬国外媒体
+  - DOMAIN,litvfreemobile-hichannel.cdn.hinet.net,🎬国外媒体
+  - DOMAIN-SUFFIX,channel5.com,🎬国外媒体
+  - DOMAIN-SUFFIX,my5.tv,🎬国外媒体
+  - DOMAIN,d349g9zuie06uo.cloudfront.net,🎬国外媒体
+  - DOMAIN-SUFFIX,mytvsuper.com,🎬国外媒体
+  - DOMAIN-SUFFIX,tvb.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflix.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflix.net,🎬国外媒体
+  - DOMAIN-SUFFIX,nflxext.com,🎬国外媒体
+  - DOMAIN-SUFFIX,nflximg.com,🎬国外媒体
+  - DOMAIN-SUFFIX,nflximg.net,🎬国外媒体
+  - DOMAIN-SUFFIX,nflxso.net,🎬国外媒体
+  - DOMAIN-SUFFIX,nflxvideo.net,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest0.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest1.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest2.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest3.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest4.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest5.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest6.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest7.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest8.com,🎬国外媒体
+  - DOMAIN-SUFFIX,netflixdnstest9.com,🎬国外媒体
+  - IP-CIDR,23.246.0.0/18,🎬国外媒体,no-resolve
+  - IP-CIDR,37.77.184.0/21,🎬国外媒体,no-resolve
+  - IP-CIDR,45.57.0.0/17,🎬国外媒体,no-resolve
+  - IP-CIDR,64.120.128.0/17,🎬国外媒体,no-resolve
+  - IP-CIDR,66.197.128.0/17,🎬国外媒体,no-resolve
+  - IP-CIDR,108.175.32.0/20,🎬国外媒体,no-resolve
+  - IP-CIDR,192.173.64.0/18,🎬国外媒体,no-resolve
+  - IP-CIDR,198.38.96.0/19,🎬国外媒体,no-resolve
+  - IP-CIDR,198.45.48.0/20,🎬国外媒体,no-resolve
+  - DOMAIN-SUFFIX,dmc.nico,🎬国外媒体
+  - DOMAIN-SUFFIX,nicovideo.jp,🎬国外媒体
+  - DOMAIN-SUFFIX,nimg.jp,🎬国外媒体
+  - DOMAIN-SUFFIX,socdm.com,🎬国外媒体
+  - DOMAIN-SUFFIX,pbs.org,🎬国外媒体
+  - DOMAIN-SUFFIX,phncdn.com,🎬国外媒体
+  - DOMAIN-SUFFIX,pornhub.com,🎬国外媒体
+  - DOMAIN-SUFFIX,pornhubpremium.com,🎬国外媒体
+  - DOMAIN-SUFFIX,skyking.com.tw,🎬国外媒体
+  - DOMAIN,hamifans.emome.net,🎬国外媒体
+  - DOMAIN-SUFFIX,twitch.tv,🎬国外媒体
+  - DOMAIN-SUFFIX,twitchcdn.net,🎬国外媒体
+  - DOMAIN-SUFFIX,ttvnw.net,🎬国外媒体
+  - DOMAIN-SUFFIX,jtvnw.net,🎬国外媒体
+  - DOMAIN-SUFFIX,viu.com,🎬国外媒体
+  - DOMAIN-SUFFIX,viu.tv,🎬国外媒体
+  - DOMAIN,api.viu.now.com,🎬国外媒体
+  - DOMAIN,d1k2us671qcoau.cloudfront.net,🎬国外媒体
+  - DOMAIN,d2anahhhmp1ffz.cloudfront.net,🎬国外媒体
+  - DOMAIN,dfp6rglgjqszk.cloudfront.net,🎬国外媒体
+  - DOMAIN-SUFFIX,googlevideo.com,🎬国外媒体
+  - DOMAIN-SUFFIX,youtube.com,🎬国外媒体
+  - DOMAIN,youtubei.googleapis.com,🎬国外媒体
+  - DOMAIN-SUFFIX,biliapi.com,🎬哔哩哔哩
+  - DOMAIN-SUFFIX,biliapi.net,🎬哔哩哔哩
+  - DOMAIN-SUFFIX,bilibili.com,🎬哔哩哔哩
+  - DOMAIN-SUFFIX,bilibili.tv,🎬哔哩哔哩
+  - DOMAIN-SUFFIX,bilivideo.com,🎬哔哩哔哩
+
+  - DOMAIN-SUFFIX,local,DIRECT
+  - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+  - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR,100.64.0.0/10,DIRECT,no-resolve
+  - IP-CIDR6,::1/128,DIRECT,no-resolve
+  - IP-CIDR6,fc00::/7,DIRECT,no-resolve
+  - IP-CIDR6,fe80::/10,DIRECT,no-resolve
+  - IP-CIDR6,fd00::/8,DIRECT,no-resolve
+  - DOMAIN,app.adjust.com,DIRECT
+  - DOMAIN-SUFFIX,googletraveladservices.com,DIRECT
+  - DOMAIN,dl.google.com,DIRECT
+  - DOMAIN,mtalk.google.com,DIRECT
+  - DOMAIN,livew.l.qq.com,DIRECT
+  - DOMAIN,vd.l.qq.com,DIRECT
+  - DOMAIN,analytics.strava.com,DIRECT
+  - DOMAIN,msg.umeng.com,DIRECT
+  - DOMAIN,msg.umengcloud.com,DIRECT
+  - DOMAIN-SUFFIX,qhres.com,DIRECT
+  - DOMAIN-SUFFIX,qhimg.com,DIRECT
+  - DOMAIN-SUFFIX,akadns.net,DIRECT
+  - DOMAIN-SUFFIX,alibaba.com,DIRECT
+  - DOMAIN-SUFFIX,alicdn.com,DIRECT
+  - DOMAIN-SUFFIX,alikunlun.com,DIRECT
+  - DOMAIN-SUFFIX,alipay.com,DIRECT
+  - DOMAIN-SUFFIX,amap.com,DIRECT
+  - DOMAIN-SUFFIX,autonavi.com,DIRECT
+  - DOMAIN-SUFFIX,dingtalk.com,DIRECT
+  - DOMAIN-SUFFIX,mxhichina.com,DIRECT
+  - DOMAIN-SUFFIX,soku.com,DIRECT
+  - DOMAIN-SUFFIX,taobao.com,DIRECT
+  - DOMAIN-SUFFIX,tmall.com,DIRECT
+  - DOMAIN-SUFFIX,tmall.hk,DIRECT
+  - DOMAIN-SUFFIX,ykimg.com,DIRECT
+  - DOMAIN-SUFFIX,youku.com,DIRECT
+  - DOMAIN-SUFFIX,xiami.com,DIRECT
+  - DOMAIN-SUFFIX,xiami.net,DIRECT
+  - DOMAIN-SUFFIX,aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,apple.co,DIRECT
+  - DOMAIN-SUFFIX,apple.com,DIRECT
+  - DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+  - DOMAIN-SUFFIX,appstore.com,DIRECT
+  - DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,crashlytics.com,DIRECT
+  - DOMAIN-SUFFIX,icloud.com,DIRECT
+  - DOMAIN-SUFFIX,icloud-content.com,DIRECT
+  - DOMAIN-SUFFIX,me.com,DIRECT
+  - DOMAIN-SUFFIX,mzstatic.com,DIRECT
+  - DOMAIN,www-cdn.icloud.com.akadns.net,DIRECT
+  - DOMAIN-SUFFIX,baidu.com,DIRECT
+  - DOMAIN-SUFFIX,baidubcr.com,DIRECT
+  - DOMAIN-SUFFIX,bdstatic.com,DIRECT
+  - DOMAIN-SUFFIX,yunjiasu-cdn.net,DIRECT
+  - DOMAIN-SUFFIX,acgvideo.com,DIRECT
+  - DOMAIN-SUFFIX,hdslb.com,DIRECT
+  - DOMAIN-SUFFIX,blizzard.com,DIRECT
+  - DOMAIN-SUFFIX,battle.net,DIRECT
+  - DOMAIN,blzddist1-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,feiliao.com,DIRECT
+  - DOMAIN-SUFFIX,pstatp.com,DIRECT
+  - DOMAIN-SUFFIX,snssdk.com,DIRECT
+  - DOMAIN-SUFFIX,iesdouyin.com,DIRECT
+  - DOMAIN-SUFFIX,toutiao.com,DIRECT
+  - DOMAIN-SUFFIX,cctv.com,DIRECT
+  - DOMAIN-SUFFIX,cctvpic.com,DIRECT
+  - DOMAIN-SUFFIX,livechina.com,DIRECT
+  - DOMAIN-SUFFIX,didialift.com,DIRECT
+  - DOMAIN-SUFFIX,didiglobal.com,DIRECT
+  - DOMAIN-SUFFIX,udache.com,DIRECT
+  - DOMAIN-SUFFIX,343480.com,DIRECT
+  - DOMAIN-SUFFIX,baduziyuan.com,DIRECT
+  - DOMAIN-SUFFIX,com-hs-hkdy.com,DIRECT
+  - DOMAIN-SUFFIX,czybjz.com,DIRECT
+  - DOMAIN-SUFFIX,dandanzan.com,DIRECT
+  - DOMAIN-SUFFIX,fjhps.com,DIRECT
+  - DOMAIN-SUFFIX,kuyunbo.club,DIRECT
+  - DOMAIN-SUFFIX,21cn.com,DIRECT
+  - DOMAIN-SUFFIX,hitv.com,DIRECT
+  - DOMAIN-SUFFIX,mgtv.com,DIRECT
+  - DOMAIN-SUFFIX,iqiyi.com,DIRECT
+  - DOMAIN-SUFFIX,iqiyipic.com,DIRECT
+  - DOMAIN-SUFFIX,71.am.com,DIRECT
+  - DOMAIN-SUFFIX,jd.com,DIRECT
+  - DOMAIN-SUFFIX,jd.hk,DIRECT
+  - DOMAIN-SUFFIX,jdpay.com,DIRECT
+  - DOMAIN-SUFFIX,360buyimg.com,DIRECT
+  - DOMAIN-SUFFIX,iciba.com,DIRECT
+  - DOMAIN-SUFFIX,ksosoft.com,DIRECT
+  - DOMAIN-SUFFIX,meitu.com,DIRECT
+  - DOMAIN-SUFFIX,meitudata.com,DIRECT
+  - DOMAIN-SUFFIX,meitustat.com,DIRECT
+  - DOMAIN-SUFFIX,meipai.com,DIRECT
+  - DOMAIN-SUFFIX,duokan.com,DIRECT
+  - DOMAIN-SUFFIX,mi-img.com,DIRECT
+  - DOMAIN-SUFFIX,miui.com,DIRECT
+  - DOMAIN-SUFFIX,miwifi.com,DIRECT
+  - DOMAIN-SUFFIX,xiaomi.com,DIRECT
+  - DOMAIN-SUFFIX,microsoft.com,DIRECT
+  - DOMAIN-SUFFIX,msecnd.net,DIRECT
+  - DOMAIN-SUFFIX,office365.com,DIRECT
+  - DOMAIN-SUFFIX,outlook.com,DIRECT
+  - DOMAIN-SUFFIX,s-microsoft.com,DIRECT
+  - DOMAIN-SUFFIX,visualstudio.com,DIRECT
+  - DOMAIN-SUFFIX,windows.com,DIRECT
+  - DOMAIN-SUFFIX,windowsupdate.com,DIRECT
+  - DOMAIN,officecdn-microsoft-com.akamaized.net,DIRECT
+  - DOMAIN-SUFFIX,163.com,DIRECT
+  - DOMAIN-SUFFIX,126.net,DIRECT
+  - DOMAIN-SUFFIX,127.net,DIRECT
+  - DOMAIN-SUFFIX,163yun.com,DIRECT
+  - DOMAIN-SUFFIX,lofter.com,DIRECT
+  - DOMAIN-SUFFIX,netease.com,DIRECT
+  - DOMAIN-SUFFIX,ydstatic.com,DIRECT
+  - DOMAIN-SUFFIX,sina.com,DIRECT
+  - DOMAIN-SUFFIX,weibo.com,DIRECT
+  - DOMAIN-SUFFIX,weibocdn.com,DIRECT
+  - DOMAIN-SUFFIX,sohu.com,DIRECT
+  - DOMAIN-SUFFIX,sohucs.com,DIRECT
+  - DOMAIN-SUFFIX,sohu-inc.com,DIRECT
+  - DOMAIN-SUFFIX,v-56.com,DIRECT
+  - DOMAIN-SUFFIX,sogo.com,DIRECT
+  - DOMAIN-SUFFIX,sogou.com,DIRECT
+  - DOMAIN-SUFFIX,sogoucdn.com,DIRECT
+  - DOMAIN-SUFFIX,steampowered.com,DIRECT
+  - DOMAIN-SUFFIX,steam-chat.com,DIRECT
+  - DOMAIN-SUFFIX,steamgames.com,DIRECT
+  - DOMAIN-SUFFIX,steamusercontent.com,DIRECT
+  - DOMAIN-SUFFIX,steamcontent.com,DIRECT
+  - DOMAIN-SUFFIX,steamstatic.com,DIRECT
+  - DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,steamstat.us,DIRECT
+  - DOMAIN-SUFFIX,gtimg.com,DIRECT
+  - DOMAIN-SUFFIX,idqqimg.com,DIRECT
+  - DOMAIN-SUFFIX,igamecj.com,DIRECT
+  - DOMAIN-SUFFIX,myapp.com,DIRECT
+  - DOMAIN-SUFFIX,myqcloud.com,DIRECT
+  - DOMAIN-SUFFIX,qq.com,DIRECT
+  - DOMAIN-SUFFIX,tencent.com,DIRECT
+  - DOMAIN-SUFFIX,tencent-cloud.net,DIRECT
+  - DOMAIN-SUFFIX,jstucdn.com,DIRECT
+  - DOMAIN-SUFFIX,zimuzu.io,DIRECT
+  - DOMAIN-SUFFIX,zimuzu.tv,DIRECT
+  - DOMAIN-SUFFIX,zmz2019.com,DIRECT
+  - DOMAIN-SUFFIX,zmzapi.com,DIRECT
+  - DOMAIN-SUFFIX,zmzapi.net,DIRECT
+  - DOMAIN-SUFFIX,zmzfile.com,DIRECT
+  - DOMAIN-SUFFIX,ccgslb.com,DIRECT
+  - DOMAIN-SUFFIX,ccgslb.net,DIRECT
+  - DOMAIN-SUFFIX,chinanetcenter.com,DIRECT
+  - DOMAIN-SUFFIX,meixincdn.com,DIRECT
+  - DOMAIN-SUFFIX,ourdvs.com,DIRECT
+  - DOMAIN-SUFFIX,staticdn.net,DIRECT
+  - DOMAIN-SUFFIX,wangsu.com,DIRECT
+  - DOMAIN-SUFFIX,ipip.net,DIRECT
+  - DOMAIN-SUFFIX,ip.la,DIRECT
+  - DOMAIN-SUFFIX,ip-cdn.com,DIRECT
+  - DOMAIN-SUFFIX,ipv6-test.com,DIRECT
+  - DOMAIN-SUFFIX,test-ipv6.com,DIRECT
+  - DOMAIN-SUFFIX,whatismyip.com,DIRECT
+  - DOMAIN-SUFFIX,netspeedtestmaster.com,DIRECT
+  - DOMAIN,speedtest.macpaw.com,DIRECT
+  - DOMAIN-SUFFIX,awesome-hd.me,DIRECT
+  - DOMAIN-SUFFIX,broadcasthe.net,DIRECT
+  - DOMAIN-SUFFIX,chdbits.co,DIRECT
+  - DOMAIN-SUFFIX,classix-unlimited.co.uk,DIRECT
+  - DOMAIN-SUFFIX,empornium.me,DIRECT
+  - DOMAIN-SUFFIX,gazellegames.net,DIRECT
+  - DOMAIN-SUFFIX,hdchina.org,DIRECT
+  - DOMAIN-SUFFIX,hdsky.me,DIRECT
+  - DOMAIN-SUFFIX,icetorrent.org,DIRECT
+  - DOMAIN-SUFFIX,jpopsuki.eu,DIRECT
+  - DOMAIN-SUFFIX,keepfrds.com,DIRECT
+  - DOMAIN-SUFFIX,madsrevolution.net,DIRECT
+  - DOMAIN-SUFFIX,m-team.cc,DIRECT
+  - DOMAIN-SUFFIX,nanyangpt.com,DIRECT
+  - DOMAIN-SUFFIX,ncore.cc,DIRECT
+  - DOMAIN-SUFFIX,open.cd,DIRECT
+  - DOMAIN-SUFFIX,ourbits.club,DIRECT
+  - DOMAIN-SUFFIX,passthepopcorn.me,DIRECT
+  - DOMAIN-SUFFIX,privatehd.to,DIRECT
+  - DOMAIN-SUFFIX,redacted.ch,DIRECT
+  - DOMAIN-SUFFIX,springsunday.net,DIRECT
+  - DOMAIN-SUFFIX,tjupt.org,DIRECT
+  - DOMAIN-SUFFIX,totheglory.im,DIRECT
+  - DOMAIN-SUFFIX,acm.org,DIRECT
+  - DOMAIN-SUFFIX,acs.org,DIRECT
+  - DOMAIN-SUFFIX,aip.org,DIRECT
+  - DOMAIN-SUFFIX,ams.org,DIRECT
+  - DOMAIN-SUFFIX,annualreviews.org,DIRECT
+  - DOMAIN-SUFFIX,aps.org,DIRECT
+  - DOMAIN-SUFFIX,ascelibrary.org,DIRECT
+  - DOMAIN-SUFFIX,asm.org,DIRECT
+  - DOMAIN-SUFFIX,asme.org,DIRECT
+  - DOMAIN-SUFFIX,astm.org,DIRECT
+  - DOMAIN-SUFFIX,bmj.com,DIRECT
+  - DOMAIN-SUFFIX,cambridge.org,DIRECT
+  - DOMAIN-SUFFIX,cas.org,DIRECT
+  - DOMAIN-SUFFIX,clarivate.com,DIRECT
+  - DOMAIN-SUFFIX,ebscohost.com,DIRECT
+  - DOMAIN-SUFFIX,emerald.com,DIRECT
+  - DOMAIN-SUFFIX,engineeringvillage.com,DIRECT
+  - DOMAIN-SUFFIX,icevirtuallibrary.com,DIRECT
+  - DOMAIN-SUFFIX,ieee.org,DIRECT
+  - DOMAIN-SUFFIX,imf.org,DIRECT
+  - DOMAIN-SUFFIX,iop.org,DIRECT
+  - DOMAIN-SUFFIX,jamanetwork.com,DIRECT
+  - DOMAIN-SUFFIX,jhu.edu,DIRECT
+  - DOMAIN-SUFFIX,jstor.org,DIRECT
+  - DOMAIN-SUFFIX,karger.com,DIRECT
+  - DOMAIN-SUFFIX,libguides.com,DIRECT
+  - DOMAIN-SUFFIX,madsrevolution.net,DIRECT
+  - DOMAIN-SUFFIX,mpg.de,DIRECT
+  - DOMAIN-SUFFIX,myilibrary.com,DIRECT
+  - DOMAIN-SUFFIX,nature.com,DIRECT
+  - DOMAIN-SUFFIX,oecd-ilibrary.org,DIRECT
+  - DOMAIN-SUFFIX,osapublishing.org,DIRECT
+  - DOMAIN-SUFFIX,oup.com,DIRECT
+  - DOMAIN-SUFFIX,ovid.com,DIRECT
+  - DOMAIN-SUFFIX,oxfordartonline.com,DIRECT
+  - DOMAIN-SUFFIX,oxfordbibliographies.com,DIRECT
+  - DOMAIN-SUFFIX,oxfordmusiconline.com,DIRECT
+  - DOMAIN-SUFFIX,pnas.org,DIRECT
+  - DOMAIN-SUFFIX,proquest.com,DIRECT
+  - DOMAIN-SUFFIX,rsc.org,DIRECT
+  - DOMAIN-SUFFIX,sagepub.com,DIRECT
+  - DOMAIN-SUFFIX,sciencedirect.com,DIRECT
+  - DOMAIN-SUFFIX,sciencemag.org,DIRECT
+  - DOMAIN-SUFFIX,scopus.com,DIRECT
+  - DOMAIN-SUFFIX,siam.org,DIRECT
+  - DOMAIN-SUFFIX,spiedigitallibrary.org,DIRECT
+  - DOMAIN-SUFFIX,springer.com,DIRECT
+  - DOMAIN-SUFFIX,springerlink.com,DIRECT
+  - DOMAIN-SUFFIX,tandfonline.com,DIRECT
+  - DOMAIN-SUFFIX,un.org,DIRECT
+  - DOMAIN-SUFFIX,uni-bielefeld.de,DIRECT
+  - DOMAIN-SUFFIX,webofknowledge.com,DIRECT
+  - DOMAIN-SUFFIX,westlaw.com,DIRECT
+  - DOMAIN-SUFFIX,wiley.com,DIRECT
+  - DOMAIN-SUFFIX,worldbank.org,DIRECT
+  - DOMAIN-SUFFIX,worldscientific.com,DIRECT
+  - DOMAIN-SUFFIX,cn,DIRECT
+  - DOMAIN-SUFFIX,360in.com,DIRECT
+  - DOMAIN-SUFFIX,51ym.me,DIRECT
+  - DOMAIN-SUFFIX,8686c.com,DIRECT
+  - DOMAIN-SUFFIX,abchina.com,DIRECT
+  - DOMAIN-SUFFIX,accuweather.com,DIRECT
+  - DOMAIN-SUFFIX,aicoinstorge.com,DIRECT
+  - DOMAIN-SUFFIX,air-matters.com,DIRECT
+  - DOMAIN-SUFFIX,air-matters.io,DIRECT
+  - DOMAIN-SUFFIX,aixifan.com,DIRECT
+  - DOMAIN-SUFFIX,amd.com,DIRECT
+  - DOMAIN-SUFFIX,b612.net,DIRECT
+  - DOMAIN-SUFFIX,bdatu.com,DIRECT
+  - DOMAIN-SUFFIX,beitaichufang.com,DIRECT
+  - DOMAIN-SUFFIX,bjango.com,DIRECT
+  - DOMAIN-SUFFIX,booking.com,DIRECT
+  - DOMAIN-SUFFIX,bstatic.com,DIRECT
+  - DOMAIN-SUFFIX,cailianpress.com,DIRECT
+  - DOMAIN-SUFFIX,camera360.com,DIRECT
+  - DOMAIN-SUFFIX,chinaso.com,DIRECT
+  - DOMAIN-SUFFIX,chua.pro,DIRECT
+  - DOMAIN-SUFFIX,chuimg.com,DIRECT
+  - DOMAIN-SUFFIX,chunyu.mobi,DIRECT
+  - DOMAIN-SUFFIX,chushou.tv,DIRECT
+  - DOMAIN-SUFFIX,cmbchina.com,DIRECT
+  - DOMAIN-SUFFIX,cmbimg.com,DIRECT
+  - DOMAIN-SUFFIX,ctrip.com,DIRECT
+  - DOMAIN-SUFFIX,dfcfw.com,DIRECT
+  - DOMAIN-SUFFIX,docschina.org,DIRECT
+  - DOMAIN-SUFFIX,douban.com,DIRECT
+  - DOMAIN-SUFFIX,doubanio.com,DIRECT
+  - DOMAIN-SUFFIX,douyu.com,DIRECT
+  - DOMAIN-SUFFIX,dxycdn.com,DIRECT
+  - DOMAIN-SUFFIX,dytt8.net,DIRECT
+  - DOMAIN-SUFFIX,eastmoney.com,DIRECT
+  - DOMAIN-SUFFIX,eudic.net,DIRECT
+  - DOMAIN-SUFFIX,feng.com,DIRECT
+  - DOMAIN-SUFFIX,fengkongcloud.com,DIRECT
+  - DOMAIN-SUFFIX,frdic.com,DIRECT
+  - DOMAIN-SUFFIX,futu5.com,DIRECT
+  - DOMAIN-SUFFIX,futunn.com,DIRECT
+  - DOMAIN-SUFFIX,gandi.net,DIRECT
+  - DOMAIN-SUFFIX,geilicdn.com,DIRECT
+  - DOMAIN-SUFFIX,getpricetag.com,DIRECT
+  - DOMAIN-SUFFIX,gifshow.com,DIRECT
+  - DOMAIN-SUFFIX,godic.net,DIRECT
+  - DOMAIN-SUFFIX,hicloud.com,DIRECT
+  - DOMAIN-SUFFIX,hongxiu.com,DIRECT
+  - DOMAIN-SUFFIX,hostbuf.com,DIRECT
+  - DOMAIN-SUFFIX,huxiucdn.com,DIRECT
+  - DOMAIN-SUFFIX,huya.com,DIRECT
+  - DOMAIN-SUFFIX,infinitynewtab.com,DIRECT
+  - DOMAIN-SUFFIX,ithome.com,DIRECT
+  - DOMAIN-SUFFIX,java.com,DIRECT
+  - DOMAIN-SUFFIX,jidian.im,DIRECT
+  - DOMAIN-SUFFIX,kaiyanapp.com,DIRECT
+  - DOMAIN-SUFFIX,kaspersky-labs.com,DIRECT
+  - DOMAIN-SUFFIX,keepcdn.com,DIRECT
+  - DOMAIN-SUFFIX,kkmh.com,DIRECT
+  - DOMAIN-SUFFIX,licdn.com,DIRECT
+  - DOMAIN-SUFFIX,linkedin.com,DIRECT
+  - DOMAIN-SUFFIX,loli.net,DIRECT
+  - DOMAIN-SUFFIX,luojilab.com,DIRECT
+  - DOMAIN-SUFFIX,maoyan.com,DIRECT
+  - DOMAIN-SUFFIX,maoyun.tv,DIRECT
+  - DOMAIN-SUFFIX,meituan.com,DIRECT
+  - DOMAIN-SUFFIX,meituan.net,DIRECT
+  - DOMAIN-SUFFIX,mobike.com,DIRECT
+  - DOMAIN-SUFFIX,moke.com,DIRECT
+  - DOMAIN-SUFFIX,mubu.com,DIRECT
+  - DOMAIN-SUFFIX,myzaker.com,DIRECT
+  - DOMAIN-SUFFIX,nim-lang-cn.org,DIRECT
+  - DOMAIN-SUFFIX,nvidia.com,DIRECT
+  - DOMAIN-SUFFIX,oracle.com,DIRECT
+  - DOMAIN-SUFFIX,paypal.com,DIRECT
+  - DOMAIN-SUFFIX,paypalobjects.com,DIRECT
+  - DOMAIN-SUFFIX,qdaily.com,DIRECT
+  - DOMAIN-SUFFIX,qidian.com,DIRECT
+  - DOMAIN-SUFFIX,qyer.com,DIRECT
+  - DOMAIN-SUFFIX,qyerstatic.com,DIRECT
+  - DOMAIN-SUFFIX,raychase.net,DIRECT
+  - DOMAIN-SUFFIX,ronghub.com,DIRECT
+  - DOMAIN-SUFFIX,ruguoapp.com,DIRECT
+  - DOMAIN-SUFFIX,s-reader.com,DIRECT
+  - DOMAIN-SUFFIX,sankuai.com,DIRECT
+  - DOMAIN-SUFFIX,scomper.me,DIRECT
+  - DOMAIN-SUFFIX,seafile.com,DIRECT
+  - DOMAIN-SUFFIX,sm.ms,DIRECT
+  - DOMAIN-SUFFIX,smzdm.com,DIRECT
+  - DOMAIN-SUFFIX,snapdrop.net,DIRECT
+  - DOMAIN-SUFFIX,snwx.com,DIRECT
+  - DOMAIN-SUFFIX,sspai.com,DIRECT
+  - DOMAIN-SUFFIX,takungpao.com,DIRECT
+  - DOMAIN-SUFFIX,teamviewer.com,DIRECT
+  - DOMAIN-SUFFIX,tianyancha.com,DIRECT
+  - DOMAIN-SUFFIX,udacity.com,DIRECT
+  - DOMAIN-SUFFIX,uning.com,DIRECT
+  - DOMAIN-SUFFIX,vmware.com,DIRECT
+  - DOMAIN-SUFFIX,weather.com,DIRECT
+  - DOMAIN-SUFFIX,weico.cc,DIRECT
+  - DOMAIN-SUFFIX,weidian.com,DIRECT
+  - DOMAIN-SUFFIX,xiachufang.com,DIRECT
+  - DOMAIN-SUFFIX,ximalaya.com,DIRECT
+  - DOMAIN-SUFFIX,xinhuanet.com,DIRECT
+  - DOMAIN-SUFFIX,xmcdn.com,DIRECT
+  - DOMAIN-SUFFIX,yangkeduo.com,DIRECT
+  - DOMAIN-SUFFIX,zhangzishi.cc,DIRECT
+  - DOMAIN-SUFFIX,zhihu.com,DIRECT
+  - DOMAIN-SUFFIX,zhimg.com,DIRECT
+  - DOMAIN-SUFFIX,zhuihd.com,DIRECT
+  - DOMAIN,download.jetbrains.com,DIRECT
+  - DOMAIN,images-cn.ssl-images-amazon.com,DIRECT
+  - IP-CIDR,119.28.28.28/32,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+
+  - MATCH,⚓️其他流量
+
